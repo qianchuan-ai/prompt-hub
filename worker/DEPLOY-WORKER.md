@@ -1,7 +1,11 @@
 # Agnes AI 代理 Worker 部署指南
 
-把 Agnes 的 Key 藏到 Cloudflare Worker 里，浏览器只调 Worker、不直接碰 Agnes。
-好处：① 访客免填 Key ② Key 不暴露在页面源码 ③ 解决浏览器直连 Agnes 的 CORS 跨域。
+把 Agnes 的 Key 藏到 Cloudflare Worker 里，调用方只调 Worker、不直接碰 Agnes。
+好处：① 调用方免持 Key ② Key 不暴露在任何客户端/会话 ③ 解决直连 Agnes 的 CORS 跨域。
+
+> **全模态代理**：`index.js` 已升级为路径透传，代理 `apihub.agnes-ai.com` 的整个 `/v1/*`，
+> 不止 chat——`/v1/chat/completions`、`/v1/images/generations`、`/v1/videos`（异步提交）、
+> `/v1/videos/{task_id}`（轮询）全部通用。一处部署，图/视频/对话都能经它走。
 
 ## 0. 准备
 - 一个 Cloudflare 账号（免费就行，Workers 免费额度够用）
@@ -55,6 +59,10 @@ var AI_CONFIG = {
   proxy: true   // true=走 Worker 代理（Key 在 Worker 端）；false=浏览器直连 Agnes（需访客自填 Key）
 };
 ```
+全模态调用示例（Worker 地址相同，只换路径）：
+- 对话：`POST {WORKER}/v1/chat/completions`
+- 出图：`POST {WORKER}/v1/images/generations`
+- 出视频：`POST {WORKER}/v1/videos` → 拿 `task_id` → `GET {WORKER}/v1/videos/{task_id}` 轮询
 改完重建：
 ```bash
 node scripts/build.js
