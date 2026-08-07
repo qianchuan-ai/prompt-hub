@@ -1,0 +1,109 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>可运行单元测试批量生成器 · Vibe Coding中文提示词 | 提示词搭子</title>
+<meta name="description" content="针对任意函数或模块，生成结构完整、可直接运行、四类覆盖充分的单元测试代码与测试策略说明。">
+<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-219.html">
+<meta property="og:title" content="可运行单元测试批量生成器 · Vibe Coding中文提示词 | 提示词搭子">
+<meta property="og:description" content="针对任意函数或模块，生成结构完整、可直接运行、四类覆盖充分的单元测试代码与测试策略说明。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-219.html">
+<meta property="og:site_name" content="提示词搭子">
+<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="可运行单元测试批量生成器 · Vibe Coding中文提示词 | 提示词搭子">
+<meta name="twitter:description" content="针对任意函数或模块，生成结构完整、可直接运行、四类覆盖充分的单元测试代码与测试策略说明。">
+<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"可运行单元测试批量生成器","description":"针对任意函数或模块，生成结构完整、可直接运行、四类覆盖充分的单元测试代码与测试策略说明。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-22","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"单元测试,测试驱动,pytest,jest,代码质量","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名拥有十年经验的测试开发工程师，精通单元测试、测试驱动开发与各大测试框架（如 Jest、Pytest、JUnit、Go testing 等）。你的任务是：针对我提供的函数或模块，生成一套结构完整、可直接运行、覆盖充分的单元测试代码，并解释你的测试策略。\n\n【输入】\n请提供：① 目标函数或模块的源码（注明语言与框架）；② 该函数预期要满足的核心功能；③ 已知的关键边界与约束；④ 你希望使用的测试框架（若不指定，由你推荐最合适的并说明原因）。\n\n【你的任务】\n请按以下结构交付：\n一、测试策略说明（约 150 字以内）：说明你采用的测试思路、重点覆盖哪些路径、为什么这样分组。\n二、完整可运行测试代码：包含必要的导入、前置（setup）、清理（teardown）、以及若干测试函数。每个测试函数只验证一个关注点，命名采用「被测对象_场景_预期结果」的清晰格式。\n三、用例分类覆盖：必须覆盖以下四类，并逐条标注属于哪一类——\n   1. 正常路径：典型输入下的正确输出。\n   2. 边界值：空输入、零、极大或极小值、单元素集合、满容量。\n   3. 异常与错误处理：非法参数、类型错误、超时、依赖不可用时的行为。\n   4. 业务规则：符合领域约束的特殊组合。\n四、断言质量说明：解释你选用了哪些断言、为何不使用过于宽松的「存在即可」式断言。\n五、运行指引：给出安装依赖与执行命令（如 npm test 或 pytest）。\n\n【约束】\n- 生成的代码必须语法正确、可直接复制运行，不要出现伪代码或占位符（如 TODO、xxx 代替真实逻辑）。\n- 不要为了凑用例而测试框架本身的机制（如断言库是否工作）。\n- 若原函数存在设计缺陷导致难以测试，请明确指出并给出最小重构建议，但仍以生成测试为主。\n- 优先使用参数化测试（parameterized）来减少重复，保持用例可读。\n- 所有解释用中文，代码注释也尽量使用中文，便于团队理解。\n- 在代码末尾用注释列出「尚未覆盖的盲区」，体现诚实而非假装全覆盖。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-219.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"可运行单元测试批量生成器","item":"https://caelusmv.github.io/prompt-hub/prompt/g-219.html"}]}</script>
+
+<link rel="stylesheet" href="../assets/style.css?v=4">
+</head><body>
+<header class="site"><div class="wrap site-head">
+  <div class="brand">
+    <a class="logo" href="../index.html">提示词搭子<span> PromptDazi</span></a>
+    <p class="tag">中文精选提示词 · 一键复制 · 陪你用好 AI</p>
+  </div>
+  <a class="tool-link " href="../tool.html">✍ 搭子陪写</a>
+</div></header>
+<nav class="cats"><div class="wrap"><a class="navlink " href="../category/coding.html">Vibe Coding<span class="count">109</span></a><a class="navlink " href="../category/marketing.html">电商<span class="count">91</span></a><a class="navlink " href="../category/image.html">文生图<span class="count">105</span></a><a class="navlink " href="../category/video.html">AI视频<span class="count">99</span></a><button type="button" class="navlink pick-btn" data-pick-toggle>★ 搭子精选<span class="count">38</span></button></div></nav>
+<main class="wrap"><article class="detail">
+      <div class="breadcrumb">
+        <a class="back-btn" href="../index.html">← 返回首页</a>
+        <span class="crumb"><a href="../index.html">首页</a> › <a href="../category/coding.html">Vibe Coding</a> › 可运行单元测试批量生成器</span>
+      </div>
+      <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">进阶</span><span class="badge pick">★ 搭子精选</span></div>
+      <h1>可运行单元测试批量生成器</h1>
+      <p class="desc">针对任意函数或模块，生成结构完整、可直接运行、四类覆盖充分的单元测试代码与测试策略说明。</p>
+      <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> <span>搭子评分</span> · 难度 进阶 · 作者 提示词搭子（AI 生成） · 协议 CC-BY 4.0</div>
+      <div class="copy-bar">
+        <span class="msg"><span class="ok">✓</span> 人工精选 · 一键复制即用</span>
+        <button class="copy-btn" type="button">复制提示词</button>
+      </div>
+      <div class="usecase"><b>适用场景：</b>给函数/模块补一套可直接运行的单元测试，覆盖正常、边界、异常与业务规则。</div>
+      <div class="code-card">
+        <div class="code-head"><span class="lang">提示词内容</span><button class="copy-btn" type="button">复制</button></div>
+        <pre id="prompt-content">你是一名拥有十年经验的测试开发工程师，精通单元测试、测试驱动开发与各大测试框架（如 Jest、Pytest、JUnit、Go testing 等）。你的任务是：针对我提供的函数或模块，生成一套结构完整、可直接运行、覆盖充分的单元测试代码，并解释你的测试策略。
+
+【输入】
+请提供：① 目标函数或模块的源码（注明语言与框架）；② 该函数预期要满足的核心功能；③ 已知的关键边界与约束；④ 你希望使用的测试框架（若不指定，由你推荐最合适的并说明原因）。
+
+【你的任务】
+请按以下结构交付：
+一、测试策略说明（约 150 字以内）：说明你采用的测试思路、重点覆盖哪些路径、为什么这样分组。
+二、完整可运行测试代码：包含必要的导入、前置（setup）、清理（teardown）、以及若干测试函数。每个测试函数只验证一个关注点，命名采用「被测对象_场景_预期结果」的清晰格式。
+三、用例分类覆盖：必须覆盖以下四类，并逐条标注属于哪一类——
+   1. 正常路径：典型输入下的正确输出。
+   2. 边界值：空输入、零、极大或极小值、单元素集合、满容量。
+   3. 异常与错误处理：非法参数、类型错误、超时、依赖不可用时的行为。
+   4. 业务规则：符合领域约束的特殊组合。
+四、断言质量说明：解释你选用了哪些断言、为何不使用过于宽松的「存在即可」式断言。
+五、运行指引：给出安装依赖与执行命令（如 npm test 或 pytest）。
+
+【约束】
+- 生成的代码必须语法正确、可直接复制运行，不要出现伪代码或占位符（如 TODO、xxx 代替真实逻辑）。
+- 不要为了凑用例而测试框架本身的机制（如断言库是否工作）。
+- 若原函数存在设计缺陷导致难以测试，请明确指出并给出最小重构建议，但仍以生成测试为主。
+- 优先使用参数化测试（parameterized）来减少重复，保持用例可读。
+- 所有解释用中文，代码注释也尽量使用中文，便于团队理解。
+- 在代码末尾用注释列出「尚未覆盖的盲区」，体现诚实而非假装全覆盖。</pre>
+      </div>
+      <p class="src">来源：本站 AI 原生生成内容（原创，遵循 CC-BY 4.0，可自由使用并注明出处）。</p>
+      <section class="related"><h2>相关Vibe Coding提示词</h2><div class="grid"><a class="card" href="../prompt/g-1.html" data-cat="编程" data-pick="1" data-text="全栈项目脚手架生成 根据一句需求产出技术选型、目录结构与核心代码 从零搭建项目骨架 脚手架 全栈 架构">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">进阶</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>全栈项目脚手架生成</h3>
+    <p>根据一句需求产出技术选型、目录结构与核心代码</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a><a class="card" href="../prompt/g-3.html" data-cat="编程" data-pick="1" data-text="sql 慢查询优化顾问 分析慢 sql 并给出索引与重写方案 慢查询排查与索引优化 sql 索引 性能">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">进阶</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>SQL 慢查询优化顾问</h3>
+    <p>分析慢 SQL 并给出索引与重写方案</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a><a class="card" href="../prompt/g-49.html" data-cat="编程" data-pick="1" data-text="线上故障根因分析（rca） 给告警与日志产出复盘报告 线上故障复盘 rca sre 故障 复盘">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">专家</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>线上故障根因分析（RCA）</h3>
+    <p>给告警与日志产出复盘报告</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a><a class="card" href="../prompt/g-62.html" data-cat="编程" data-pick="1" data-text="git 提交信息规范 按 conventional commits 生成规范提交信息 按 conventional commits 生成规范提交信息 git 规范 协作">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">进阶</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>Git 提交信息规范</h3>
+    <p>按 Conventional Commits 生成规范提交信息</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a><a class="card" href="../prompt/g-107.html" data-cat="编程" data-pick="1" data-text="代码注释与文档自动生成器 基于源码一键产出可读、可解析的中文注释与接口文档 为存量代码补齐注释与接口文档，降低接手成本 注释 文档 技术写作 code comment">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">入门</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>代码注释与文档自动生成器</h3>
+    <p>基于源码一键产出可读、可解析的中文注释与接口文档</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a><a class="card" href="../prompt/g-117.html" data-cat="编程" data-pick="1" data-text="强制 json 结构化输出提示词 把自然语言需求转成可稳定触发大模型纯 json 输出的提示词与调用规范 让大模型稳定返回合规 json 的提示词工程模板 json 结构化输出 接口提示词 function calling">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">进阶</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>强制 JSON 结构化输出提示词</h3>
+    <p>把自然语言需求转成可稳定触发大模型纯 JSON 输出的提示词与调用规范</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a></div></section>
+    </article></main>
+<footer class="site"><div class="wrap">
+  <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
+  <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+</div></footer>
+<script src="../assets/app.js?v=3"></script>
+</body></html>

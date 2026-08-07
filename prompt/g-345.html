@@ -1,0 +1,109 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第三方 API 对接联调问题排查手册生成器 · Vibe Coding中文提示词 | 提示词搭子</title>
+<meta name="description" content="对接外部接口联调受阻时，生成一份从网络层到业务层的分层排查手册与证据收集清单，快速定位是我方还是对方的问题。">
+<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-345.html">
+<meta property="og:title" content="第三方 API 对接联调问题排查手册生成器 · Vibe Coding中文提示词 | 提示词搭子">
+<meta property="og:description" content="对接外部接口联调受阻时，生成一份从网络层到业务层的分层排查手册与证据收集清单，快速定位是我方还是对方的问题。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-345.html">
+<meta property="og:site_name" content="提示词搭子">
+<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="第三方 API 对接联调问题排查手册生成器 · Vibe Coding中文提示词 | 提示词搭子">
+<meta name="twitter:description" content="对接外部接口联调受阻时，生成一份从网络层到业务层的分层排查手册与证据收集清单，快速定位是我方还是对方的问题。">
+<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"第三方 API 对接联调问题排查手册生成器","description":"对接外部接口联调受阻时，生成一份从网络层到业务层的分层排查手册与证据收集清单，快速定位是我方还是对方的问题。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-08-04","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"接口对接,故障排查,后端开发,联调","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名有丰富外部系统对接经验的后端工程师。我正在与第三方服务做接口联调并遇到问题，请为我生成一份结构化的排查手册。\n\n我提供的背景：\n- 第三方服务类型：{支付、短信、地图、物流、身份核验、云存储、自定义}\n- 我方技术栈与调用方式：{语言框架、HTTP 客户端、是否经过网关或代理}\n- 当前现象：{例如超时、证书错误、签名校验失败、回调收不到、偶发五百、字段缺失}\n- 环境：{本地 / 测试 / 预发 / 生产}\n- 已经尝试过的手段：{填写，没有可写“暂无”}\n\n请按以下七个层次输出排查手册，每一层都要给出具体的验证命令或代码片段、预期结果、以及该结果分别指向什么结论：\n第一层是网络连通性，覆盖域名解析、出口地址是否在对方白名单、端口是否放通、是否被公司代理拦截、是否存在跨地域访问问题。\n第二层是传输安全，覆盖证书链是否完整、协议版本是否被对方限制、系统时间偏差是否导致签名过期、是否需要双向认证。\n第三层是请求构造，覆盖请求方法、内容类型、字符编码、参数排序规则、空值参与签名与否、时间戳格式、随机串是否复用。\n第四层是鉴权与签名，给出一套可复现的自查流程，包括如何用对方文档中的示例数据反向验证我方签名算法是否正确，这一步能最快分清是算法错还是密钥错。\n第五层是幂等与重试，说明哪些错误码可以重试、哪些绝对不能重试、重试的退避策略如何设定、如何避免重复扣款或重复发货。\n第六层是回调接收，覆盖回调地址是否可被公网访问、是否被安全组或防火墙拦截、验签是否正确、响应体格式是否符合对方要求、处理耗时是否超过对方等待阈值导致重复回调。\n第七层是业务语义，覆盖字段含义理解偏差、金额单位是元还是分、时区差异、枚举值取值范围、分页规则。\n\n完成分层排查后，请再输出三部分内容：\n一、证据收集清单。列出在联系第三方技术支持之前必须准备好的十项材料，例如完整请求响应报文、请求唯一标识、精确到毫秒的时间点、我方出口地址、复现步骤、抓包文件。\n二、对外沟通模板。写一份发给第三方技术支持的问题描述模板，要求事实与结论分离，先给现象与证据，再给我方的初步判断，避免直接指责对方系统故障。\n三、长期防护建议。给出六条工程实践建议，覆盖接口调用日志留痕、超时与熔断配置、沙箱与生产配置隔离、密钥轮换、对方变更公告的订阅机制、以及关键链路的兜底方案。\n\n输出要求：所有命令与代码需可直接复制执行；涉及密钥、令牌与商户号的位置一律使用占位符，禁止在输出中包含任何真实凭据；无法确定的第三方规则请明确标注为需查阅对方文档确认，不要凭印象作答。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-345.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"第三方 API 对接联调问题排查手册生成器","item":"https://caelusmv.github.io/prompt-hub/prompt/g-345.html"}]}</script>
+
+<link rel="stylesheet" href="../assets/style.css?v=4">
+</head><body>
+<header class="site"><div class="wrap site-head">
+  <div class="brand">
+    <a class="logo" href="../index.html">提示词搭子<span> PromptDazi</span></a>
+    <p class="tag">中文精选提示词 · 一键复制 · 陪你用好 AI</p>
+  </div>
+  <a class="tool-link " href="../tool.html">✍ 搭子陪写</a>
+</div></header>
+<nav class="cats"><div class="wrap"><a class="navlink " href="../category/coding.html">Vibe Coding<span class="count">109</span></a><a class="navlink " href="../category/marketing.html">电商<span class="count">91</span></a><a class="navlink " href="../category/image.html">文生图<span class="count">105</span></a><a class="navlink " href="../category/video.html">AI视频<span class="count">99</span></a><button type="button" class="navlink pick-btn" data-pick-toggle>★ 搭子精选<span class="count">38</span></button></div></nav>
+<main class="wrap"><article class="detail">
+      <div class="breadcrumb">
+        <a class="back-btn" href="../index.html">← 返回首页</a>
+        <span class="crumb"><a href="../index.html">首页</a> › <a href="../category/coding.html">Vibe Coding</a> › 第三方 API 对接联调问题排查手册生成器</span>
+      </div>
+      <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">进阶</span><span class="badge pick">★ 搭子精选</span></div>
+      <h1>第三方 API 对接联调问题排查手册生成器</h1>
+      <p class="desc">对接外部接口联调受阻时，生成一份从网络层到业务层的分层排查手册与证据收集清单，快速定位是我方还是对方的问题。</p>
+      <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> <span>搭子评分</span> · 难度 进阶 · 作者 提示词搭子（AI 生成） · 协议 CC-BY 4.0</div>
+      <div class="copy-bar">
+        <span class="msg"><span class="ok">✓</span> 人工精选 · 一键复制即用</span>
+        <button class="copy-btn" type="button">复制提示词</button>
+      </div>
+      <div class="usecase"><b>适用场景：</b>对接支付、短信、物流等第三方接口时联调报错、回调收不到，需要快速分清是我方问题还是对方问题。</div>
+      <div class="code-card">
+        <div class="code-head"><span class="lang">提示词内容</span><button class="copy-btn" type="button">复制</button></div>
+        <pre id="prompt-content">你是一名有丰富外部系统对接经验的后端工程师。我正在与第三方服务做接口联调并遇到问题，请为我生成一份结构化的排查手册。
+
+我提供的背景：
+- 第三方服务类型：{支付、短信、地图、物流、身份核验、云存储、自定义}
+- 我方技术栈与调用方式：{语言框架、HTTP 客户端、是否经过网关或代理}
+- 当前现象：{例如超时、证书错误、签名校验失败、回调收不到、偶发五百、字段缺失}
+- 环境：{本地 / 测试 / 预发 / 生产}
+- 已经尝试过的手段：{填写，没有可写“暂无”}
+
+请按以下七个层次输出排查手册，每一层都要给出具体的验证命令或代码片段、预期结果、以及该结果分别指向什么结论：
+第一层是网络连通性，覆盖域名解析、出口地址是否在对方白名单、端口是否放通、是否被公司代理拦截、是否存在跨地域访问问题。
+第二层是传输安全，覆盖证书链是否完整、协议版本是否被对方限制、系统时间偏差是否导致签名过期、是否需要双向认证。
+第三层是请求构造，覆盖请求方法、内容类型、字符编码、参数排序规则、空值参与签名与否、时间戳格式、随机串是否复用。
+第四层是鉴权与签名，给出一套可复现的自查流程，包括如何用对方文档中的示例数据反向验证我方签名算法是否正确，这一步能最快分清是算法错还是密钥错。
+第五层是幂等与重试，说明哪些错误码可以重试、哪些绝对不能重试、重试的退避策略如何设定、如何避免重复扣款或重复发货。
+第六层是回调接收，覆盖回调地址是否可被公网访问、是否被安全组或防火墙拦截、验签是否正确、响应体格式是否符合对方要求、处理耗时是否超过对方等待阈值导致重复回调。
+第七层是业务语义，覆盖字段含义理解偏差、金额单位是元还是分、时区差异、枚举值取值范围、分页规则。
+
+完成分层排查后，请再输出三部分内容：
+一、证据收集清单。列出在联系第三方技术支持之前必须准备好的十项材料，例如完整请求响应报文、请求唯一标识、精确到毫秒的时间点、我方出口地址、复现步骤、抓包文件。
+二、对外沟通模板。写一份发给第三方技术支持的问题描述模板，要求事实与结论分离，先给现象与证据，再给我方的初步判断，避免直接指责对方系统故障。
+三、长期防护建议。给出六条工程实践建议，覆盖接口调用日志留痕、超时与熔断配置、沙箱与生产配置隔离、密钥轮换、对方变更公告的订阅机制、以及关键链路的兜底方案。
+
+输出要求：所有命令与代码需可直接复制执行；涉及密钥、令牌与商户号的位置一律使用占位符，禁止在输出中包含任何真实凭据；无法确定的第三方规则请明确标注为需查阅对方文档确认，不要凭印象作答。</pre>
+      </div>
+      <p class="src">来源：本站 AI 原生生成内容（原创，遵循 CC-BY 4.0，可自由使用并注明出处）。</p>
+      <section class="related"><h2>相关Vibe Coding提示词</h2><div class="grid"><a class="card" href="../prompt/g-1.html" data-cat="编程" data-pick="1" data-text="全栈项目脚手架生成 根据一句需求产出技术选型、目录结构与核心代码 从零搭建项目骨架 脚手架 全栈 架构">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">进阶</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>全栈项目脚手架生成</h3>
+    <p>根据一句需求产出技术选型、目录结构与核心代码</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a><a class="card" href="../prompt/g-3.html" data-cat="编程" data-pick="1" data-text="sql 慢查询优化顾问 分析慢 sql 并给出索引与重写方案 慢查询排查与索引优化 sql 索引 性能">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">进阶</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>SQL 慢查询优化顾问</h3>
+    <p>分析慢 SQL 并给出索引与重写方案</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a><a class="card" href="../prompt/g-49.html" data-cat="编程" data-pick="1" data-text="线上故障根因分析（rca） 给告警与日志产出复盘报告 线上故障复盘 rca sre 故障 复盘">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">专家</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>线上故障根因分析（RCA）</h3>
+    <p>给告警与日志产出复盘报告</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a><a class="card" href="../prompt/g-62.html" data-cat="编程" data-pick="1" data-text="git 提交信息规范 按 conventional commits 生成规范提交信息 按 conventional commits 生成规范提交信息 git 规范 协作">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">进阶</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>Git 提交信息规范</h3>
+    <p>按 Conventional Commits 生成规范提交信息</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a><a class="card" href="../prompt/g-107.html" data-cat="编程" data-pick="1" data-text="代码注释与文档自动生成器 基于源码一键产出可读、可解析的中文注释与接口文档 为存量代码补齐注释与接口文档，降低接手成本 注释 文档 技术写作 code comment">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">入门</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>代码注释与文档自动生成器</h3>
+    <p>基于源码一键产出可读、可解析的中文注释与接口文档</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a><a class="card" href="../prompt/g-117.html" data-cat="编程" data-pick="1" data-text="强制 json 结构化输出提示词 把自然语言需求转成可稳定触发大模型纯 json 输出的提示词与调用规范 让大模型稳定返回合规 json 的提示词工程模板 json 结构化输出 接口提示词 function calling">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">进阶</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>强制 JSON 结构化输出提示词</h3>
+    <p>把自然语言需求转成可稳定触发大模型纯 JSON 输出的提示词与调用规范</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a></div></section>
+    </article></main>
+<footer class="site"><div class="wrap">
+  <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
+  <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+</div></footer>
+<script src="../assets/app.js?v=3"></script>
+</body></html>

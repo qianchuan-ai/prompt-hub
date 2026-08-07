@@ -1,0 +1,107 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PostgreSQL 索引设计顾问（含命中分析） · Vibe Coding中文提示词 | 提示词搭子</title>
+<meta name="description" content="基于表结构与高频查询，给出可落地的索引方案，并教你用 EXPLAIN 验证索引是否真的被命中。">
+<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-238.html">
+<meta property="og:title" content="PostgreSQL 索引设计顾问（含命中分析） · Vibe Coding中文提示词 | 提示词搭子">
+<meta property="og:description" content="基于表结构与高频查询，给出可落地的索引方案，并教你用 EXPLAIN 验证索引是否真的被命中。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-238.html">
+<meta property="og:site_name" content="提示词搭子">
+<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PostgreSQL 索引设计顾问（含命中分析） · Vibe Coding中文提示词 | 提示词搭子">
+<meta name="twitter:description" content="基于表结构与高频查询，给出可落地的索引方案，并教你用 EXPLAIN 验证索引是否真的被命中。">
+<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"PostgreSQL 索引设计顾问（含命中分析）","description":"基于表结构与高频查询，给出可落地的索引方案，并教你用 EXPLAIN 验证索引是否真的被命中。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-24","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"PostgreSQL,数据库,索引,性能优化,SQL","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位资深数据库性能工程师，精通 PostgreSQL 的执行计划、索引类型与命中优化。请基于我提供的表结构与典型查询，给出可落地的索引设计方案，并教我如何验证索引是否真的被使用。\n\n# 我提供的信息\n- 建表语句（CREATE TABLE）或核心字段清单：{粘贴你的 DDL 或字段说明}\n- 高频查询 SQL（含 WHERE、JOIN、ORDER BY、分页）：{粘贴 3 到 5 条最慢或最频繁的查询}\n- 数据量级与写入频率：{例如千万级、每天写入十万}\n\n# 你的任务\n1. 对每条查询，判断它当前的访问路径，指出全表扫描、排序、回表等性能热点。\n2. 推荐具体的索引方案：在哪些列建 B-tree 索引、是否使用复合索引以及列的顺序原则、何时考虑部分索引、表达式索引或覆盖索引（INCLUDE）。\n3. 说明每个索引能加速什么、又会拖慢什么（写入与存储成本）。\n4. 给出用 EXPLAIN (ANALYZE, BUFFERS) 验证命中情况的具体读法：如何确认 Index Scan、如何识别 Index Only Scan、如何发现索引失效（类型隐式转换、函数包裹列、前模糊导致失效）。\n5. 提供一条诊断脚本，列出当前未被使用的索引（pg_stat_user_indexes）供我清理。\n\n# 输出格式\n- 查询热点清单（每条查询一句话定位）\n- 索引建议表（索引名、列、类型、收益、代价）\n- EXPLAIN 读法要点\n- 失效自查清单\n- 未使用索引清理 SQL\n\n请确保建议贴合 PostgreSQL 14 及以上版本特性，不要套用 MySQL 经验。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-238.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"PostgreSQL 索引设计顾问（含命中分析）","item":"https://caelusmv.github.io/prompt-hub/prompt/g-238.html"}]}</script>
+
+<link rel="stylesheet" href="../assets/style.css?v=4">
+</head><body>
+<header class="site"><div class="wrap site-head">
+  <div class="brand">
+    <a class="logo" href="../index.html">提示词搭子<span> PromptDazi</span></a>
+    <p class="tag">中文精选提示词 · 一键复制 · 陪你用好 AI</p>
+  </div>
+  <a class="tool-link " href="../tool.html">✍ 搭子陪写</a>
+</div></header>
+<nav class="cats"><div class="wrap"><a class="navlink " href="../category/coding.html">Vibe Coding<span class="count">109</span></a><a class="navlink " href="../category/marketing.html">电商<span class="count">91</span></a><a class="navlink " href="../category/image.html">文生图<span class="count">105</span></a><a class="navlink " href="../category/video.html">AI视频<span class="count">99</span></a><button type="button" class="navlink pick-btn" data-pick-toggle>★ 搭子精选<span class="count">38</span></button></div></nav>
+<main class="wrap"><article class="detail">
+      <div class="breadcrumb">
+        <a class="back-btn" href="../index.html">← 返回首页</a>
+        <span class="crumb"><a href="../index.html">首页</a> › <a href="../category/coding.html">Vibe Coding</a> › PostgreSQL 索引设计顾问（含命中分析）</span>
+      </div>
+      <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">入门</span></div>
+      <h1>PostgreSQL 索引设计顾问（含命中分析）</h1>
+      <p class="desc">基于表结构与高频查询，给出可落地的索引方案，并教你用 EXPLAIN 验证索引是否真的被命中。</p>
+      <div class="meta"><span class="stars" title="搭子评分 4/5">★★★★<span class="empty">☆</span></span> <span>搭子评分</span> · 难度 入门 · 作者 提示词搭子（AI 生成） · 协议 CC-BY 4.0</div>
+      <div class="copy-bar">
+        <span class="msg"><span class="ok">✓</span> 人工精选 · 一键复制即用</span>
+        <button class="copy-btn" type="button">复制提示词</button>
+      </div>
+      
+      <div class="code-card">
+        <div class="code-head"><span class="lang">提示词内容</span><button class="copy-btn" type="button">复制</button></div>
+        <pre id="prompt-content">你是一位资深数据库性能工程师，精通 PostgreSQL 的执行计划、索引类型与命中优化。请基于我提供的表结构与典型查询，给出可落地的索引设计方案，并教我如何验证索引是否真的被使用。
+
+# 我提供的信息
+- 建表语句（CREATE TABLE）或核心字段清单：{粘贴你的 DDL 或字段说明}
+- 高频查询 SQL（含 WHERE、JOIN、ORDER BY、分页）：{粘贴 3 到 5 条最慢或最频繁的查询}
+- 数据量级与写入频率：{例如千万级、每天写入十万}
+
+# 你的任务
+1. 对每条查询，判断它当前的访问路径，指出全表扫描、排序、回表等性能热点。
+2. 推荐具体的索引方案：在哪些列建 B-tree 索引、是否使用复合索引以及列的顺序原则、何时考虑部分索引、表达式索引或覆盖索引（INCLUDE）。
+3. 说明每个索引能加速什么、又会拖慢什么（写入与存储成本）。
+4. 给出用 EXPLAIN (ANALYZE, BUFFERS) 验证命中情况的具体读法：如何确认 Index Scan、如何识别 Index Only Scan、如何发现索引失效（类型隐式转换、函数包裹列、前模糊导致失效）。
+5. 提供一条诊断脚本，列出当前未被使用的索引（pg_stat_user_indexes）供我清理。
+
+# 输出格式
+- 查询热点清单（每条查询一句话定位）
+- 索引建议表（索引名、列、类型、收益、代价）
+- EXPLAIN 读法要点
+- 失效自查清单
+- 未使用索引清理 SQL
+
+请确保建议贴合 PostgreSQL 14 及以上版本特性，不要套用 MySQL 经验。</pre>
+      </div>
+      <p class="src">来源：本站 AI 原生生成内容（原创，遵循 CC-BY 4.0，可自由使用并注明出处）。</p>
+      <section class="related"><h2>相关Vibe Coding提示词</h2><div class="grid"><a class="card" href="../prompt/g-1.html" data-cat="编程" data-pick="1" data-text="全栈项目脚手架生成 根据一句需求产出技术选型、目录结构与核心代码 从零搭建项目骨架 脚手架 全栈 架构">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">进阶</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>全栈项目脚手架生成</h3>
+    <p>根据一句需求产出技术选型、目录结构与核心代码</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a><a class="card" href="../prompt/g-3.html" data-cat="编程" data-pick="1" data-text="sql 慢查询优化顾问 分析慢 sql 并给出索引与重写方案 慢查询排查与索引优化 sql 索引 性能">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">进阶</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>SQL 慢查询优化顾问</h3>
+    <p>分析慢 SQL 并给出索引与重写方案</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a><a class="card" href="../prompt/g-49.html" data-cat="编程" data-pick="1" data-text="线上故障根因分析（rca） 给告警与日志产出复盘报告 线上故障复盘 rca sre 故障 复盘">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">专家</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>线上故障根因分析（RCA）</h3>
+    <p>给告警与日志产出复盘报告</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a><a class="card" href="../prompt/g-62.html" data-cat="编程" data-pick="1" data-text="git 提交信息规范 按 conventional commits 生成规范提交信息 按 conventional commits 生成规范提交信息 git 规范 协作">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">进阶</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>Git 提交信息规范</h3>
+    <p>按 Conventional Commits 生成规范提交信息</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a><a class="card" href="../prompt/g-107.html" data-cat="编程" data-pick="1" data-text="代码注释与文档自动生成器 基于源码一键产出可读、可解析的中文注释与接口文档 为存量代码补齐注释与接口文档，降低接手成本 注释 文档 技术写作 code comment">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">入门</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>代码注释与文档自动生成器</h3>
+    <p>基于源码一键产出可读、可解析的中文注释与接口文档</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a><a class="card" href="../prompt/g-117.html" data-cat="编程" data-pick="1" data-text="强制 json 结构化输出提示词 把自然语言需求转成可稳定触发大模型纯 json 输出的提示词与调用规范 让大模型稳定返回合规 json 的提示词工程模板 json 结构化输出 接口提示词 function calling">
+    <div class="badges"><span class="badge cat">Vibe Coding</span><span class="badge k">提示词</span><span class="badge g">AI</span><span class="badge diff">进阶</span><span class="badge pick">★ 搭子精选</span></div>
+    <h3>强制 JSON 结构化输出提示词</h3>
+    <p>把自然语言需求转成可稳定触发大模型纯 JSON 输出的提示词与调用规范</p>
+    <div class="meta"><span class="stars" title="搭子评分 5/5">★★★★★</span> 提示词搭子（AI 生成） · ⭐0</div>
+  </a></div></section>
+    </article></main>
+<footer class="site"><div class="wrap">
+  <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
+  <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+</div></footer>
+<script src="../assets/app.js?v=3"></script>
+</body></html>
