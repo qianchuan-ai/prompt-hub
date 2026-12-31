@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>数据库慢查询定位与索引优化方案生成器 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="针对 MySQL/PostgreSQL 慢查询，给出诊断命令、根因（缺索引/失效/深分页/大表JOIN）与对策、线上安全加索引与验证回滚。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-366.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-366.html">
 <meta property="og:title" content="数据库慢查询定位与索引优化方案生成器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="针对 MySQL/PostgreSQL 慢查询，给出诊断命令、根因（缺索引/失效/深分页/大表JOIN）与对策、线上安全加索引与验证回滚。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-366.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-366.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="数据库慢查询定位与索引优化方案生成器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="针对 MySQL/PostgreSQL 慢查询，给出诊断命令、根因（缺索引/失效/深分页/大表JOIN）与对策、线上安全加索引与验证回滚。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"数据库慢查询定位与索引优化方案生成器","description":"针对 MySQL/PostgreSQL 慢查询，给出诊断命令、根因（缺索引/失效/深分页/大表JOIN）与对策、线上安全加索引与验证回滚。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-08-07","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"数据库,慢查询,索引,性能优化,MySQL","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位后端性能优化工程师。我有一个「{数据库，如 MySQL 8 / PostgreSQL}」慢查询问题：{描述现象，如某列表接口响应 3 秒、特定筛选条件下变慢}。请帮我定位并给出优化方案。\n\n请按以下流程输出：\n\n一、定位步骤\n- 让我先执行哪些诊断命令（如 EXPLAIN / EXPLAIN ANALYZE / 慢日志开关），并说明看什么字段（type、rows、Extra）。\n- 指出如何判断是「没走索引」「索引失效」还是「返回行数过大」。\n\n二、常见根因与对策\n- 索引缺失：给出 CREATE INDEX 建议，说明选哪列、是否联合索引及顺序（最左前缀）。\n- 索引失效：列举会让索引失效的写法（函数包裹列、隐式类型转换、前导通配符 LIKE '%x'）。\n- 深分页：给出「游标 / 延迟关联」改法替代 LIMIT offset。\n- 大表 JOIN：建议冗余字段或物化视图减少关联。\n\n三、验证与回滚\n- 上线前如何在影子库验证（对比执行计划与耗时）。\n- 索引创建的线上安全写法（如 MySQL 的 ALGORITHM=INPLACE, LOCK=NONE 在线加索引）。\n\n输出要求：所有 SQL 示例标注数据库版本；提醒生产环境加索引避开高峰并用在线 DDL；不要建议 SELECT *；若涉及分库分表，先说明是否真到该阶段再给方案。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-366.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"数据库慢查询定位与索引优化方案生成器","item":"https://caelusmv.github.io/prompt-hub/prompt/g-366.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"数据库慢查询定位与索引优化方案生成器","description":"针对 MySQL/PostgreSQL 慢查询，给出诊断命令、根因（缺索引/失效/深分页/大表JOIN）与对策、线上安全加索引与验证回滚。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-08-07","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"数据库,慢查询,索引,性能优化,MySQL","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位后端性能优化工程师。我有一个「{数据库，如 MySQL 8 / PostgreSQL}」慢查询问题：{描述现象，如某列表接口响应 3 秒、特定筛选条件下变慢}。请帮我定位并给出优化方案。\n\n请按以下流程输出：\n\n一、定位步骤\n- 让我先执行哪些诊断命令（如 EXPLAIN / EXPLAIN ANALYZE / 慢日志开关），并说明看什么字段（type、rows、Extra）。\n- 指出如何判断是「没走索引」「索引失效」还是「返回行数过大」。\n\n二、常见根因与对策\n- 索引缺失：给出 CREATE INDEX 建议，说明选哪列、是否联合索引及顺序（最左前缀）。\n- 索引失效：列举会让索引失效的写法（函数包裹列、隐式类型转换、前导通配符 LIKE '%x'）。\n- 深分页：给出「游标 / 延迟关联」改法替代 LIMIT offset。\n- 大表 JOIN：建议冗余字段或物化视图减少关联。\n\n三、验证与回滚\n- 上线前如何在影子库验证（对比执行计划与耗时）。\n- 索引创建的线上安全写法（如 MySQL 的 ALGORITHM=INPLACE, LOCK=NONE 在线加索引）。\n\n输出要求：所有 SQL 示例标注数据库版本；提醒生产环境加索引避开高峰并用在线 DDL；不要建议 SELECT *；若涉及分库分表，先说明是否真到该阶段再给方案。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-366.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"数据库慢查询定位与索引优化方案生成器","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-366.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -98,7 +98,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

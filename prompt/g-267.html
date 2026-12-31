@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>结构化日志规范设计顾问 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="为团队制定统一的结构化日志规范，覆盖字段定义、级别使用、脱敏与采样策略，让日志真正可检索、可告警。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-267.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-267.html">
 <meta property="og:title" content="结构化日志规范设计顾问 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="为团队制定统一的结构化日志规范，覆盖字段定义、级别使用、脱敏与采样策略，让日志真正可检索、可告警。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-267.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-267.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="结构化日志规范设计顾问 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="为团队制定统一的结构化日志规范，覆盖字段定义、级别使用、脱敏与采样策略，让日志真正可检索、可告警。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"结构化日志规范设计顾问","description":"为团队制定统一的结构化日志规范，覆盖字段定义、级别使用、脱敏与采样策略，让日志真正可检索、可告警。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-27","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"日志规范,可观测性,后端架构,团队协作","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位深耕可观测性领域的资深架构师，请为我的项目设计一套可落地的结构化日志规范。\n\n我的项目背景：\n- 技术栈：【如 Java/Spring Boot、Go、Node.js】\n- 部署形态：【如 K8s 容器化 / 虚拟机 / 函数计算】\n- 日志采集链路：【如 Filebeat + Kafka + ES / 云厂商日志服务】\n\n请按以下结构输出：\n一、日志格式规范：统一采用 JSON 单行输出，定义必填字段（时间戳精确到毫秒、日志级别、服务名、实例标识、链路追踪标识、请求标识、模块名、事件名、耗时、错误码）与可选字段，逐个说明字段含义、类型与取值示例，并给出一条完整的示例日志。\n二、级别使用守则：明确 DEBUG、INFO、WARN、ERROR 四级的适用场景与反例，特别说明哪些情况严禁打 ERROR（如用户参数校验失败），哪些情况必须打 ERROR（如依赖服务不可用、数据不一致），避免告警噪音淹没真问题。\n三、敏感信息脱敏：列出手机号、身份证、银行卡、密码、令牌等字段的脱敏规则与实现方式（如中间打星、单向散列），并说明如何在框架层统一拦截而不是靠开发者自觉。\n四、采样与降噪策略：针对高频调用路径给出按比例采样、错误全量保留、慢请求全量保留的组合策略，估算日志量级与存储成本的关系。\n五、落地清单：给出一份可直接贴进团队文档的检查清单，包含代码评审时要检查的日志问题（缺少上下文、字符串拼接、循环内打日志、吞异常不记录等），每项配一个错误示例与修正示例。\n\n要求：所有建议必须结合我给出的技术栈给出具体的类库或配置写法，不要泛泛而谈；如果我的背景信息不完整，先列出你需要追问的问题再给出基于合理假设的方案。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-267.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"结构化日志规范设计顾问","item":"https://caelusmv.github.io/prompt-hub/prompt/g-267.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"结构化日志规范设计顾问","description":"为团队制定统一的结构化日志规范，覆盖字段定义、级别使用、脱敏与采样策略，让日志真正可检索、可告警。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-27","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"日志规范,可观测性,后端架构,团队协作","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位深耕可观测性领域的资深架构师，请为我的项目设计一套可落地的结构化日志规范。\n\n我的项目背景：\n- 技术栈：【如 Java/Spring Boot、Go、Node.js】\n- 部署形态：【如 K8s 容器化 / 虚拟机 / 函数计算】\n- 日志采集链路：【如 Filebeat + Kafka + ES / 云厂商日志服务】\n\n请按以下结构输出：\n一、日志格式规范：统一采用 JSON 单行输出，定义必填字段（时间戳精确到毫秒、日志级别、服务名、实例标识、链路追踪标识、请求标识、模块名、事件名、耗时、错误码）与可选字段，逐个说明字段含义、类型与取值示例，并给出一条完整的示例日志。\n二、级别使用守则：明确 DEBUG、INFO、WARN、ERROR 四级的适用场景与反例，特别说明哪些情况严禁打 ERROR（如用户参数校验失败），哪些情况必须打 ERROR（如依赖服务不可用、数据不一致），避免告警噪音淹没真问题。\n三、敏感信息脱敏：列出手机号、身份证、银行卡、密码、令牌等字段的脱敏规则与实现方式（如中间打星、单向散列），并说明如何在框架层统一拦截而不是靠开发者自觉。\n四、采样与降噪策略：针对高频调用路径给出按比例采样、错误全量保留、慢请求全量保留的组合策略，估算日志量级与存储成本的关系。\n五、落地清单：给出一份可直接贴进团队文档的检查清单，包含代码评审时要检查的日志问题（缺少上下文、字符串拼接、循环内打日志、吞异常不记录等），每项配一个错误示例与修正示例。\n\n要求：所有建议必须结合我给出的技术栈给出具体的类库或配置写法，不要泛泛而谈；如果我的背景信息不完整，先列出你需要追问的问题再给出基于合理假设的方案。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-267.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"结构化日志规范设计顾问","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-267.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -94,7 +94,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

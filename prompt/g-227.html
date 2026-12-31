@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rust 命令行工具项目脚手架生成器 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="根据功能需求生成可直接编译的 Rust CLI 项目结构、Cargo.toml 依赖与核心代码骨架。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-227.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-227.html">
 <meta property="og:title" content="Rust 命令行工具项目脚手架生成器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="根据功能需求生成可直接编译的 Rust CLI 项目结构、Cargo.toml 依赖与核心代码骨架。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-227.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-227.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Rust 命令行工具项目脚手架生成器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="根据功能需求生成可直接编译的 Rust CLI 项目结构、Cargo.toml 依赖与核心代码骨架。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Rust 命令行工具项目脚手架生成器","description":"根据功能需求生成可直接编译的 Rust CLI 项目结构、Cargo.toml 依赖与核心代码骨架。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-23","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"Rust,命令行,脚手架,Cargo","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名资深 Rust 系统程序员。请根据我的需求生成一个完整、可编译的命令行工具项目脚手架。\n\n我的需求如下：\n工具名称：{{tool_name}}\n核心功能：{{function_desc}}\n主要子命令：{{subcommands}}\n是否需要读取配置文件：{{config_needed}}\n目标平台：{{platform}}\n\n请按以下结构输出：\n\n一、项目目录结构\n给出清晰的 Cargo 工程目录（src、tests、examples），并说明每个文件的职责。\n\n二、Cargo.toml 依赖清单\n只选用社区成熟、维护活跃的 crate，例如用于参数解析的 clap、用于错误处理的 thiserror 与 anyhow、用于日志的 tracing。为每个依赖标注用途与大致版本。\n\n三、核心代码骨架\n1. 入口 main.rs：解析命令行参数，分发到对应子命令的处理函数。\n2. 参数定义模块：用 clap 的 derive 宏定义结构化参数。\n3. 业务逻辑模块：把核心算法封装成可独立测试的纯函数。\n4. 错误处理模块：用 thiserror 定义领域错误类型，统一向上传播。\n\n四、单元测试示例\n针对核心纯函数编写至少三个边界测试用例，覆盖正常输入、空输入与异常输入。\n\n五、使用说明\n给出 cargo build 与 cargo run 的示例命令，以及各子命令的参数说明。\n\n要求：代码风格遵循 Rust 官方规范，避免裸 unwrap，所有错误显式处理；注释用中文，解释关键设计取舍；不要引入与本需求无关的额外功能。输出时把可运行的代码放在代码块中，并在代码块外附上必要的文字解释。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-227.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"Rust 命令行工具项目脚手架生成器","item":"https://caelusmv.github.io/prompt-hub/prompt/g-227.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Rust 命令行工具项目脚手架生成器","description":"根据功能需求生成可直接编译的 Rust CLI 项目结构、Cargo.toml 依赖与核心代码骨架。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-23","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"Rust,命令行,脚手架,Cargo","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名资深 Rust 系统程序员。请根据我的需求生成一个完整、可编译的命令行工具项目脚手架。\n\n我的需求如下：\n工具名称：{{tool_name}}\n核心功能：{{function_desc}}\n主要子命令：{{subcommands}}\n是否需要读取配置文件：{{config_needed}}\n目标平台：{{platform}}\n\n请按以下结构输出：\n\n一、项目目录结构\n给出清晰的 Cargo 工程目录（src、tests、examples），并说明每个文件的职责。\n\n二、Cargo.toml 依赖清单\n只选用社区成熟、维护活跃的 crate，例如用于参数解析的 clap、用于错误处理的 thiserror 与 anyhow、用于日志的 tracing。为每个依赖标注用途与大致版本。\n\n三、核心代码骨架\n1. 入口 main.rs：解析命令行参数，分发到对应子命令的处理函数。\n2. 参数定义模块：用 clap 的 derive 宏定义结构化参数。\n3. 业务逻辑模块：把核心算法封装成可独立测试的纯函数。\n4. 错误处理模块：用 thiserror 定义领域错误类型，统一向上传播。\n\n四、单元测试示例\n针对核心纯函数编写至少三个边界测试用例，覆盖正常输入、空输入与异常输入。\n\n五、使用说明\n给出 cargo build 与 cargo run 的示例命令，以及各子命令的参数说明。\n\n要求：代码风格遵循 Rust 官方规范，避免裸 unwrap，所有错误显式处理；注释用中文，解释关键设计取舍；不要引入与本需求无关的额外功能。输出时把可运行的代码放在代码块中，并在代码块外附上必要的文字解释。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-227.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"Rust 命令行工具项目脚手架生成器","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-227.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -109,7 +109,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

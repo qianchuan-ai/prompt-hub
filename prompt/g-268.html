@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>定时任务幂等与补偿设计审查器 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="审查定时任务代码的幂等性、并发互斥与失败补偿设计，提前堵住重复扣款、重复发送这类线上事故。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-268.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-268.html">
 <meta property="og:title" content="定时任务幂等与补偿设计审查器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="审查定时任务代码的幂等性、并发互斥与失败补偿设计，提前堵住重复扣款、重复发送这类线上事故。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-268.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-268.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="定时任务幂等与补偿设计审查器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="审查定时任务代码的幂等性、并发互斥与失败补偿设计，提前堵住重复扣款、重复发送这类线上事故。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"定时任务幂等与补偿设计审查器","description":"审查定时任务代码的幂等性、并发互斥与失败补偿设计，提前堵住重复扣款、重复发送这类线上事故。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-27","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"定时任务,幂等性,稳定性,代码审查","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位经历过多次线上事故复盘的稳定性专家，请审查我提供的定时任务设计或代码，重点检查幂等与补偿机制。\n\n我会粘贴任务的触发方式、执行逻辑与代码片段。请从以下五个维度逐项审查并打分（每项满分 10 分）：\n一、幂等性：任务重复执行时是否会造成重复扣款、重复发消息、数据重复插入？是否有唯一键约束、状态机校验或去重表兜底？\n二、并发互斥：多实例部署时是否可能同时触发同一任务？是否使用了分布式锁、数据库乐观锁或分片调度来保证同一时刻只有一个执行者？锁的过期时间与任务执行时长是否匹配？\n三、失败处理：任务中途失败后，已处理的数据与未处理的数据如何区分？重试时从哪里断点续跑？是否存在重试风暴风险？\n四、超时与积压：单次执行耗时是否可能超过调度间隔导致任务堆叠？批量处理是否分页、是否限制单批规模？\n五、可观测性：任务开始、结束、处理条数、失败条数是否有日志与指标上报？失败是否触发告警而不是静默吞掉？\n\n输出格式：先给出总体风险等级（高危/中危/低危）与一句话结论，再逐维度列出「发现的问题、可能触发的事故场景、修复建议与示例代码」，最后给出一份改造优先级排序，说明哪些必须上线前修复、哪些可以排期优化。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-268.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"定时任务幂等与补偿设计审查器","item":"https://caelusmv.github.io/prompt-hub/prompt/g-268.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"定时任务幂等与补偿设计审查器","description":"审查定时任务代码的幂等性、并发互斥与失败补偿设计，提前堵住重复扣款、重复发送这类线上事故。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-27","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"定时任务,幂等性,稳定性,代码审查","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位经历过多次线上事故复盘的稳定性专家，请审查我提供的定时任务设计或代码，重点检查幂等与补偿机制。\n\n我会粘贴任务的触发方式、执行逻辑与代码片段。请从以下五个维度逐项审查并打分（每项满分 10 分）：\n一、幂等性：任务重复执行时是否会造成重复扣款、重复发消息、数据重复插入？是否有唯一键约束、状态机校验或去重表兜底？\n二、并发互斥：多实例部署时是否可能同时触发同一任务？是否使用了分布式锁、数据库乐观锁或分片调度来保证同一时刻只有一个执行者？锁的过期时间与任务执行时长是否匹配？\n三、失败处理：任务中途失败后，已处理的数据与未处理的数据如何区分？重试时从哪里断点续跑？是否存在重试风暴风险？\n四、超时与积压：单次执行耗时是否可能超过调度间隔导致任务堆叠？批量处理是否分页、是否限制单批规模？\n五、可观测性：任务开始、结束、处理条数、失败条数是否有日志与指标上报？失败是否触发告警而不是静默吞掉？\n\n输出格式：先给出总体风险等级（高危/中危/低危）与一句话结论，再逐维度列出「发现的问题、可能触发的事故场景、修复建议与示例代码」，最后给出一份改造优先级排序，说明哪些必须上线前修复、哪些可以排期优化。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-268.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"定时任务幂等与补偿设计审查器","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-268.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -89,7 +89,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

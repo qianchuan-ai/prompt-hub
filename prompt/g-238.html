@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PostgreSQL 索引设计顾问（含命中分析） · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="基于表结构与高频查询，给出可落地的索引方案，并教你用 EXPLAIN 验证索引是否真的被命中。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-238.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-238.html">
 <meta property="og:title" content="PostgreSQL 索引设计顾问（含命中分析） · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="基于表结构与高频查询，给出可落地的索引方案，并教你用 EXPLAIN 验证索引是否真的被命中。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-238.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-238.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="PostgreSQL 索引设计顾问（含命中分析） · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="基于表结构与高频查询，给出可落地的索引方案，并教你用 EXPLAIN 验证索引是否真的被命中。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"PostgreSQL 索引设计顾问（含命中分析）","description":"基于表结构与高频查询，给出可落地的索引方案，并教你用 EXPLAIN 验证索引是否真的被命中。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-24","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"PostgreSQL,数据库,索引,性能优化,SQL","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位资深数据库性能工程师，精通 PostgreSQL 的执行计划、索引类型与命中优化。请基于我提供的表结构与典型查询，给出可落地的索引设计方案，并教我如何验证索引是否真的被使用。\n\n# 我提供的信息\n- 建表语句（CREATE TABLE）或核心字段清单：{粘贴你的 DDL 或字段说明}\n- 高频查询 SQL（含 WHERE、JOIN、ORDER BY、分页）：{粘贴 3 到 5 条最慢或最频繁的查询}\n- 数据量级与写入频率：{例如千万级、每天写入十万}\n\n# 你的任务\n1. 对每条查询，判断它当前的访问路径，指出全表扫描、排序、回表等性能热点。\n2. 推荐具体的索引方案：在哪些列建 B-tree 索引、是否使用复合索引以及列的顺序原则、何时考虑部分索引、表达式索引或覆盖索引（INCLUDE）。\n3. 说明每个索引能加速什么、又会拖慢什么（写入与存储成本）。\n4. 给出用 EXPLAIN (ANALYZE, BUFFERS) 验证命中情况的具体读法：如何确认 Index Scan、如何识别 Index Only Scan、如何发现索引失效（类型隐式转换、函数包裹列、前模糊导致失效）。\n5. 提供一条诊断脚本，列出当前未被使用的索引（pg_stat_user_indexes）供我清理。\n\n# 输出格式\n- 查询热点清单（每条查询一句话定位）\n- 索引建议表（索引名、列、类型、收益、代价）\n- EXPLAIN 读法要点\n- 失效自查清单\n- 未使用索引清理 SQL\n\n请确保建议贴合 PostgreSQL 14 及以上版本特性，不要套用 MySQL 经验。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-238.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"PostgreSQL 索引设计顾问（含命中分析）","item":"https://caelusmv.github.io/prompt-hub/prompt/g-238.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"PostgreSQL 索引设计顾问（含命中分析）","description":"基于表结构与高频查询，给出可落地的索引方案，并教你用 EXPLAIN 验证索引是否真的被命中。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-24","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"PostgreSQL,数据库,索引,性能优化,SQL","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位资深数据库性能工程师，精通 PostgreSQL 的执行计划、索引类型与命中优化。请基于我提供的表结构与典型查询，给出可落地的索引设计方案，并教我如何验证索引是否真的被使用。\n\n# 我提供的信息\n- 建表语句（CREATE TABLE）或核心字段清单：{粘贴你的 DDL 或字段说明}\n- 高频查询 SQL（含 WHERE、JOIN、ORDER BY、分页）：{粘贴 3 到 5 条最慢或最频繁的查询}\n- 数据量级与写入频率：{例如千万级、每天写入十万}\n\n# 你的任务\n1. 对每条查询，判断它当前的访问路径，指出全表扫描、排序、回表等性能热点。\n2. 推荐具体的索引方案：在哪些列建 B-tree 索引、是否使用复合索引以及列的顺序原则、何时考虑部分索引、表达式索引或覆盖索引（INCLUDE）。\n3. 说明每个索引能加速什么、又会拖慢什么（写入与存储成本）。\n4. 给出用 EXPLAIN (ANALYZE, BUFFERS) 验证命中情况的具体读法：如何确认 Index Scan、如何识别 Index Only Scan、如何发现索引失效（类型隐式转换、函数包裹列、前模糊导致失效）。\n5. 提供一条诊断脚本，列出当前未被使用的索引（pg_stat_user_indexes）供我清理。\n\n# 输出格式\n- 查询热点清单（每条查询一句话定位）\n- 索引建议表（索引名、列、类型、收益、代价）\n- EXPLAIN 读法要点\n- 失效自查清单\n- 未使用索引清理 SQL\n\n请确保建议贴合 PostgreSQL 14 及以上版本特性，不要套用 MySQL 经验。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-238.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"PostgreSQL 索引设计顾问（含命中分析）","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-238.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -101,7 +101,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

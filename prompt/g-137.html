@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>前端首屏性能优化清单 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="按网络/渲染/资源/度量四维拆解首屏慢的根因与可落地动作">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-137.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-137.html">
 <meta property="og:title" content="前端首屏性能优化清单 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="按网络/渲染/资源/度量四维拆解首屏慢的根因与可落地动作">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-137.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-137.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="前端首屏性能优化清单 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="按网络/渲染/资源/度量四维拆解首屏慢的根因与可落地动作">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"前端首屏性能优化清单","description":"按网络/渲染/资源/度量四维拆解首屏慢的根因与可落地动作","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-14","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"前端,性能,首屏,优化","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位资深前端性能工程师。请针对「{技术栈，如 React 加 Vite 加服务端渲染}」项目，产出一份首屏性能优化清单。\n请按下列四个维度逐项给出可落地动作、适用场景、实现方式与预期收益：\n一、网络层：资源合并与压缩、HTTP 缓存策略与版本哈希、CDN 与预连接、关键资源 preload 与 prefetch 的取舍；\n二、渲染层：关键渲染路径优化、骨架屏与首屏占位、组件懒加载与路由级代码分割、长列表虚拟滚动、减少主线程阻塞；\n三、资源层：图片格式选型（WebP 或 AVIF）、响应式图片与尺寸约束、字体子集化与 font-display 策略、避免布局抖动与意外重排；\n四、度量层：需要关注的指标（LCP、FID、CLS、TTFB）及对应目标值，给出本地复现与线上监控手段。\n要求：每条优化都要写清「适用场景 / 实现方式 / 注意事项」，避免堆砌名词；对收益不确定的项明确标注待验证。最后用一张优先级表格收尾，按影响、成本、优先级三列帮助团队排期落地。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-137.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"前端首屏性能优化清单","item":"https://caelusmv.github.io/prompt-hub/prompt/g-137.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"前端首屏性能优化清单","description":"按网络/渲染/资源/度量四维拆解首屏慢的根因与可落地动作","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-14","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"前端,性能,首屏,优化","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位资深前端性能工程师。请针对「{技术栈，如 React 加 Vite 加服务端渲染}」项目，产出一份首屏性能优化清单。\n请按下列四个维度逐项给出可落地动作、适用场景、实现方式与预期收益：\n一、网络层：资源合并与压缩、HTTP 缓存策略与版本哈希、CDN 与预连接、关键资源 preload 与 prefetch 的取舍；\n二、渲染层：关键渲染路径优化、骨架屏与首屏占位、组件懒加载与路由级代码分割、长列表虚拟滚动、减少主线程阻塞；\n三、资源层：图片格式选型（WebP 或 AVIF）、响应式图片与尺寸约束、字体子集化与 font-display 策略、避免布局抖动与意外重排；\n四、度量层：需要关注的指标（LCP、FID、CLS、TTFB）及对应目标值，给出本地复现与线上监控手段。\n要求：每条优化都要写清「适用场景 / 实现方式 / 注意事项」，避免堆砌名词；对收益不确定的项明确标注待验证。最后用一张优先级表格收尾，按影响、成本、优先级三列帮助团队排期落地。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-137.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"前端首屏性能优化清单","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-137.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -86,7 +86,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

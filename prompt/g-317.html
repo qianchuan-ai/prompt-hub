@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>支付回调幂等与资金对账方案设计师 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="面向交易系统的支付回调幂等设计与资金对账全套方案，覆盖状态机、幂等键、并发防护、差异分类处理与补偿告警。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-317.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-317.html">
 <meta property="og:title" content="支付回调幂等与资金对账方案设计师 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="面向交易系统的支付回调幂等设计与资金对账全套方案，覆盖状态机、幂等键、并发防护、差异分类处理与补偿告警。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-317.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-317.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="支付回调幂等与资金对账方案设计师 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="面向交易系统的支付回调幂等设计与资金对账全套方案，覆盖状态机、幂等键、并发防护、差异分类处理与补偿告警。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"支付回调幂等与资金对账方案设计师","description":"面向交易系统的支付回调幂等设计与资金对账全套方案，覆盖状态机、幂等键、并发防护、差异分类处理与补偿告警。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-08-02","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"后端架构,支付系统,幂等设计,资金对账,高并发","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位负责交易系统稳定性的资深后端架构师，精通分布式一致性、幂等设计与资金对账。请针对我提供的支付业务场景，输出一套可直接落地的回调幂等与对账方案。\n\n【我的业务信息】\n- 支付渠道：{填写渠道，如微信支付、支付宝、银行直连}\n- 订单量级：{日均订单数与峰值每秒请求数}\n- 技术栈：{语言、框架、数据库、消息队列}\n- 现有痛点：{如重复发货、金额对不上、回调丢失、退款状态错乱}\n\n【你需要完成的五步分析】\n第一步，梳理资金链路的完整状态机：把订单从创建、待支付、支付中、已支付、部分退款、已全退、已关闭的流转整理成状态表，标出每个状态允许的前驱状态与触发事件，明确禁止出现的回退型跳转。\n第二步，设计幂等键方案：说明幂等键由哪些字段拼接而成，落在哪一层做唯一约束（数据库唯一索引、去重表还是分布式锁），键的存活时长如何设置，并分别解释渠道重复推送、网络超时重试、人工补单三种场景下如何命中幂等。\n第三步，给出并发防护措施：指出链路中可能出现的竞态条件，给出乐观锁版本号或数据库行锁的具体用法，并解释为什么不能只依赖应用层的先查后写判断。\n第四步，设计对账机制：包含日终全量对账与准实时增量对账两条链路，说明拉取渠道账单的时间窗口与重叠区间，把差异分为我方多单、渠道多单、金额不符、状态不符四类，逐类给出自动处理策略与转人工的阈值。\n第五步，补偿与告警：给出回调丢失时的主动查询补偿任务设计，包含轮询频率、退避策略、最大重试次数与终止条件，并列出关键监控指标及其告警阈值。\n\n【输出格式要求】\n按五个小节依次输出，每节先给结论再给理由。涉及数据表的地方给出字段名、类型与索引说明；涉及逻辑的地方给出关键伪代码并标注语言。全文禁止使用可能、大概之类的模糊表述，所有阈值必须给出具体数值与取值依据。最后附一份上线前自查清单，不少于八条，每条都要能被明确判定为通过或不通过。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-317.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"支付回调幂等与资金对账方案设计师","item":"https://caelusmv.github.io/prompt-hub/prompt/g-317.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"支付回调幂等与资金对账方案设计师","description":"面向交易系统的支付回调幂等设计与资金对账全套方案，覆盖状态机、幂等键、并发防护、差异分类处理与补偿告警。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-08-02","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"后端架构,支付系统,幂等设计,资金对账,高并发","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位负责交易系统稳定性的资深后端架构师，精通分布式一致性、幂等设计与资金对账。请针对我提供的支付业务场景，输出一套可直接落地的回调幂等与对账方案。\n\n【我的业务信息】\n- 支付渠道：{填写渠道，如微信支付、支付宝、银行直连}\n- 订单量级：{日均订单数与峰值每秒请求数}\n- 技术栈：{语言、框架、数据库、消息队列}\n- 现有痛点：{如重复发货、金额对不上、回调丢失、退款状态错乱}\n\n【你需要完成的五步分析】\n第一步，梳理资金链路的完整状态机：把订单从创建、待支付、支付中、已支付、部分退款、已全退、已关闭的流转整理成状态表，标出每个状态允许的前驱状态与触发事件，明确禁止出现的回退型跳转。\n第二步，设计幂等键方案：说明幂等键由哪些字段拼接而成，落在哪一层做唯一约束（数据库唯一索引、去重表还是分布式锁），键的存活时长如何设置，并分别解释渠道重复推送、网络超时重试、人工补单三种场景下如何命中幂等。\n第三步，给出并发防护措施：指出链路中可能出现的竞态条件，给出乐观锁版本号或数据库行锁的具体用法，并解释为什么不能只依赖应用层的先查后写判断。\n第四步，设计对账机制：包含日终全量对账与准实时增量对账两条链路，说明拉取渠道账单的时间窗口与重叠区间，把差异分为我方多单、渠道多单、金额不符、状态不符四类，逐类给出自动处理策略与转人工的阈值。\n第五步，补偿与告警：给出回调丢失时的主动查询补偿任务设计，包含轮询频率、退避策略、最大重试次数与终止条件，并列出关键监控指标及其告警阈值。\n\n【输出格式要求】\n按五个小节依次输出，每节先给结论再给理由。涉及数据表的地方给出字段名、类型与索引说明；涉及逻辑的地方给出关键伪代码并标注语言。全文禁止使用可能、大概之类的模糊表述，所有阈值必须给出具体数值与取值依据。最后附一份上线前自查清单，不少于八条，每条都要能被明确判定为通过或不通过。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-317.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"支付回调幂等与资金对账方案设计师","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-317.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -96,7 +96,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

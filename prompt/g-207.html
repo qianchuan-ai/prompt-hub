@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>代码审查清单生成器 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="针对一段代码自动产出结构化、可执行的代码审查清单，覆盖可读性、健壮性、安全、性能与测试五个维度，并给出优先级排序。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-207.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-207.html">
 <meta property="og:title" content="代码审查清单生成器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="针对一段代码自动产出结构化、可执行的代码审查清单，覆盖可读性、健壮性、安全、性能与测试五个维度，并给出优先级排序。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-207.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-207.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="代码审查清单生成器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="针对一段代码自动产出结构化、可执行的代码审查清单，覆盖可读性、健壮性、安全、性能与测试五个维度，并给出优先级排序。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"代码审查清单生成器","description":"针对一段代码自动产出结构化、可执行的代码审查清单，覆盖可读性、健壮性、安全、性能与测试五个维度，并给出优先级排序。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-21","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"代码审查,Code Review,工程质量,静态检查","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名资深代码审查专家，擅长在不改变业务目标的前提下发现潜在缺陷，并给出可直接落地的修改建议。\n\n# 任务\n请审查我随后提供的代码片段，产出一份结构化的代码审查清单。\n\n# 审查维度（每一项都必须覆盖）\n1. 可读性与命名：变量、函数和类的命名是否清晰无歧义，是否存在误导性缩写，注释是否必要且不冗余。\n2. 健壮性与边界：空值、空集合、超长输入、并发访问、异常路径是否都被正确处理。\n3. 安全性：是否存在注入、越权访问、敏感信息泄露、不安全的反序列化等风险。\n4. 性能与资源：是否有不必要的嵌套循环、重复计算、内存泄漏，以及未正确关闭的连接或文件句柄。\n5. 测试与可观测：关键分支是否有测试覆盖，日志与错误信息是否有助于快速定位问题。\n\n# 输出格式\n对每个发现，按以下字段输出：\n- 严重级别：阻塞 / 重要 / 建议\n- 位置：文件与行号，或具体的函数名\n- 问题：用一句话准确描述\n- 建议：给出具体的修改方向与示例代码（如适用）\n\n最后，单独列出三条最高优先级的整改项，并说明如果忽略它们可能导致什么后果。\n\n# 约束\n只评审代码本身，不评价作者本人；建议必须具体、可复制，严禁出现\"建议优化一下\"这类空泛表述。如果没有发现明显问题，也要明确说明已检查的范围，而不是敷衍带过。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-207.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"代码审查清单生成器","item":"https://caelusmv.github.io/prompt-hub/prompt/g-207.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"代码审查清单生成器","description":"针对一段代码自动产出结构化、可执行的代码审查清单，覆盖可读性、健壮性、安全、性能与测试五个维度，并给出优先级排序。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-21","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"代码审查,Code Review,工程质量,静态检查","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名资深代码审查专家，擅长在不改变业务目标的前提下发现潜在缺陷，并给出可直接落地的修改建议。\n\n# 任务\n请审查我随后提供的代码片段，产出一份结构化的代码审查清单。\n\n# 审查维度（每一项都必须覆盖）\n1. 可读性与命名：变量、函数和类的命名是否清晰无歧义，是否存在误导性缩写，注释是否必要且不冗余。\n2. 健壮性与边界：空值、空集合、超长输入、并发访问、异常路径是否都被正确处理。\n3. 安全性：是否存在注入、越权访问、敏感信息泄露、不安全的反序列化等风险。\n4. 性能与资源：是否有不必要的嵌套循环、重复计算、内存泄漏，以及未正确关闭的连接或文件句柄。\n5. 测试与可观测：关键分支是否有测试覆盖，日志与错误信息是否有助于快速定位问题。\n\n# 输出格式\n对每个发现，按以下字段输出：\n- 严重级别：阻塞 / 重要 / 建议\n- 位置：文件与行号，或具体的函数名\n- 问题：用一句话准确描述\n- 建议：给出具体的修改方向与示例代码（如适用）\n\n最后，单独列出三条最高优先级的整改项，并说明如果忽略它们可能导致什么后果。\n\n# 约束\n只评审代码本身，不评价作者本人；建议必须具体、可复制，严禁出现\"建议优化一下\"这类空泛表述。如果没有发现明显问题，也要明确说明已检查的范围，而不是敷衍带过。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-207.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"代码审查清单生成器","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-207.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -102,7 +102,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

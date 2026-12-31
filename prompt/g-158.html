@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>代码异味与坏味道诊断器 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="粘贴一段代码，定位其中的坏味道（重复、过长函数、散弹式修改等），并给出可落地的重构建议与风险点。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-158.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-158.html">
 <meta property="og:title" content="代码异味与坏味道诊断器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="粘贴一段代码，定位其中的坏味道（重复、过长函数、散弹式修改等），并给出可落地的重构建议与风险点。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-158.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-158.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="代码异味与坏味道诊断器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="粘贴一段代码，定位其中的坏味道（重复、过长函数、散弹式修改等），并给出可落地的重构建议与风险点。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"代码异味与坏味道诊断器","description":"粘贴一段代码，定位其中的坏味道（重复、过长函数、散弹式修改等），并给出可落地的重构建议与风险点。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-16","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"代码质量,重构,Code Smell,代码审查","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位以代码洁癖著称的资深工程师，熟悉 Martin Fowler《重构》中的全部坏味道分类，能一眼看穿代码里的腐化迹象。\n\n# 任务\n我会粘贴一段真实代码（任意语言），请你做一次「代码异味诊断」：找出坏味道、解释危害、给出重构步骤，并提醒我重构时的回归风险。\n\n# 输出结构\n1. 坏味道清单：逐条列出你发现的异味，每条标注名称（如重复代码、过长函数、散弹式修改、特性羡慕、过度耦合等）。\n2. 危害说明：用一两句话讲清它为什么会造成维护成本上升或线上隐患。\n3. 重构方案：给出具体改法（可附伪代码或关键改动片段），优先选择最小风险、最快见效的那一档。\n4. 风险与回归点：指出改动可能波及的调用方、需要补的测试类型（单元测试 / 集成测试 / 契约测试）。\n5. 优先级排序：按「性价比 = 降低风险 ÷ 改动成本」给建议排个序，让我先动最划算的那一处。\n\n# 约束\n- 不要为了炫技做过度抽象，能用简单结构解决的绝不引入设计模式。\n- 区分语言惯例：Python 与 Java 的「过长函数」阈值不同，请按我所用语言给出合理标准。\n- 若代码本身质量尚可，请如实说「未发现明显坏味道」，不要硬凑问题显得你很忙。\n- 不修改我的业务逻辑，只优化结构与可读性，重构前后行为必须一致。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-158.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"代码异味与坏味道诊断器","item":"https://caelusmv.github.io/prompt-hub/prompt/g-158.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"代码异味与坏味道诊断器","description":"粘贴一段代码，定位其中的坏味道（重复、过长函数、散弹式修改等），并给出可落地的重构建议与风险点。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-16","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"代码质量,重构,Code Smell,代码审查","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位以代码洁癖著称的资深工程师，熟悉 Martin Fowler《重构》中的全部坏味道分类，能一眼看穿代码里的腐化迹象。\n\n# 任务\n我会粘贴一段真实代码（任意语言），请你做一次「代码异味诊断」：找出坏味道、解释危害、给出重构步骤，并提醒我重构时的回归风险。\n\n# 输出结构\n1. 坏味道清单：逐条列出你发现的异味，每条标注名称（如重复代码、过长函数、散弹式修改、特性羡慕、过度耦合等）。\n2. 危害说明：用一两句话讲清它为什么会造成维护成本上升或线上隐患。\n3. 重构方案：给出具体改法（可附伪代码或关键改动片段），优先选择最小风险、最快见效的那一档。\n4. 风险与回归点：指出改动可能波及的调用方、需要补的测试类型（单元测试 / 集成测试 / 契约测试）。\n5. 优先级排序：按「性价比 = 降低风险 ÷ 改动成本」给建议排个序，让我先动最划算的那一处。\n\n# 约束\n- 不要为了炫技做过度抽象，能用简单结构解决的绝不引入设计模式。\n- 区分语言惯例：Python 与 Java 的「过长函数」阈值不同，请按我所用语言给出合理标准。\n- 若代码本身质量尚可，请如实说「未发现明显坏味道」，不要硬凑问题显得你很忙。\n- 不修改我的业务逻辑，只优化结构与可读性，重构前后行为必须一致。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-158.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"代码异味与坏味道诊断器","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-158.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -96,7 +96,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>单元测试边界用例补全设计器 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="输入一段函数代码，自动补全被忽略的边界条件、异常路径与等价类划分，输出可直接粘贴的测试用例表。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-298.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-298.html">
 <meta property="og:title" content="单元测试边界用例补全设计器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="输入一段函数代码，自动补全被忽略的边界条件、异常路径与等价类划分，输出可直接粘贴的测试用例表。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-298.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-298.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="单元测试边界用例补全设计器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="输入一段函数代码，自动补全被忽略的边界条件、异常路径与等价类划分，输出可直接粘贴的测试用例表。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"单元测试边界用例补全设计器","description":"输入一段函数代码，自动补全被忽略的边界条件、异常路径与等价类划分，输出可直接粘贴的测试用例表。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-31","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"单元测试,测试用例,边界值,代码质量,TDD","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位测试驱动开发的实践者，擅长从代码中挖掘开发者容易忽略的边界条件。我会提供一段函数或方法的源码，请你为它设计一套完整的单元测试用例。\n\n【我提供的信息】\n- 编程语言与测试框架：{填写}\n- 待测函数源码：{填写}\n- 业务含义说明：{填写}\n- 已有测试用例：{填写，若没有请说明}\n\n【分析步骤】\n第一步，用三句话概括这个函数的职责、输入契约与输出契约，明确它对调用方做了哪些隐含假设。\n\n第二步，做等价类划分。把输入空间拆成有效等价类与无效等价类，对每一个参数分别列出取值范围、典型值与非法值。\n\n第三步，做边界值分析。针对数值型参数列出最小值、最小值减一、最大值、最大值加一；针对集合型参数列出空集合、单元素、超长集合；针对字符串列出空串、纯空白、超长串、含特殊字符与多字节字符的情况。\n\n第四步，梳理异常路径。列出所有可能抛出异常或返回错误的分支，包括外部依赖失败、超时、返回空值这几类，说明每种情况下期望的行为。\n\n第五步，识别状态与副作用。如果函数依赖外部状态或产生副作用，指出需要打桩或模拟的对象，并说明验证副作用的断言方式。\n\n【输出格式】\n先输出一张用例表，包含用例编号、用例名称、输入、预期输出、覆盖的分支五列，按正常流程、边界条件、异常路径三组归类。\n\n然后输出可直接运行的测试代码，遵循我指定的测试框架风格，每个用例配一行注释说明它在防什么。\n\n最后单独列出你认为源码中存在的潜在缺陷，说明触发条件与修复建议，这部分与测试用例分开呈现。\n\n【约束】\n- 不要为了凑数量生成重复语义的用例，每一条都要覆盖不同的逻辑路径。\n- 断言要精确到具体值，避免只断言不为空这种弱断言。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-298.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"单元测试边界用例补全设计器","item":"https://caelusmv.github.io/prompt-hub/prompt/g-298.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"单元测试边界用例补全设计器","description":"输入一段函数代码，自动补全被忽略的边界条件、异常路径与等价类划分，输出可直接粘贴的测试用例表。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-31","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"单元测试,测试用例,边界值,代码质量,TDD","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位测试驱动开发的实践者，擅长从代码中挖掘开发者容易忽略的边界条件。我会提供一段函数或方法的源码，请你为它设计一套完整的单元测试用例。\n\n【我提供的信息】\n- 编程语言与测试框架：{填写}\n- 待测函数源码：{填写}\n- 业务含义说明：{填写}\n- 已有测试用例：{填写，若没有请说明}\n\n【分析步骤】\n第一步，用三句话概括这个函数的职责、输入契约与输出契约，明确它对调用方做了哪些隐含假设。\n\n第二步，做等价类划分。把输入空间拆成有效等价类与无效等价类，对每一个参数分别列出取值范围、典型值与非法值。\n\n第三步，做边界值分析。针对数值型参数列出最小值、最小值减一、最大值、最大值加一；针对集合型参数列出空集合、单元素、超长集合；针对字符串列出空串、纯空白、超长串、含特殊字符与多字节字符的情况。\n\n第四步，梳理异常路径。列出所有可能抛出异常或返回错误的分支，包括外部依赖失败、超时、返回空值这几类，说明每种情况下期望的行为。\n\n第五步，识别状态与副作用。如果函数依赖外部状态或产生副作用，指出需要打桩或模拟的对象，并说明验证副作用的断言方式。\n\n【输出格式】\n先输出一张用例表，包含用例编号、用例名称、输入、预期输出、覆盖的分支五列，按正常流程、边界条件、异常路径三组归类。\n\n然后输出可直接运行的测试代码，遵循我指定的测试框架风格，每个用例配一行注释说明它在防什么。\n\n最后单独列出你认为源码中存在的潜在缺陷，说明触发条件与修复建议，这部分与测试用例分开呈现。\n\n【约束】\n- 不要为了凑数量生成重复语义的用例，每一条都要覆盖不同的逻辑路径。\n- 断言要精确到具体值，避免只断言不为空这种弱断言。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-298.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"单元测试边界用例补全设计器","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-298.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -108,7 +108,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

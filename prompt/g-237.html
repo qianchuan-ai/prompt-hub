@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>前端错误边界与降级重试策略生成器 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="面向前端工程师，基于业务场景与技术栈一次性产出错误边界、重试与降级落地方案及可运行代码骨架。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-237.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-237.html">
 <meta property="og:title" content="前端错误边界与降级重试策略生成器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="面向前端工程师，基于业务场景与技术栈一次性产出错误边界、重试与降级落地方案及可运行代码骨架。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-237.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-237.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="前端错误边界与降级重试策略生成器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="面向前端工程师，基于业务场景与技术栈一次性产出错误边界、重试与降级落地方案及可运行代码骨架。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"前端错误边界与降级重试策略生成器","description":"面向前端工程师，基于业务场景与技术栈一次性产出错误边界、重试与降级落地方案及可运行代码骨架。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-24","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"前端,错误处理,重试,降级,稳定性,TypeScript","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位拥有十年经验的资深前端架构师，长期负责大型 Web 应用的稳定性与可用性建设，尤其擅长浏览器运行时错误、网络异常与优雅降级设计。现在，请基于我提供的业务场景与现有技术栈，产出一套结构清晰、可直接落地到代码里的「错误边界加降级加重试」策略方案，而不是泛泛而谈的原则。\n\n# 我提供的背景信息\n- 业务场景描述：{请在此填写，例如电商下单页的库存校验、大文件分片上传、首页实时榜单数据拉取}\n- 技术栈：{例如 React 18 与 TypeScript、Axios 请求库、自研 BFF 网关、Sentry 监控}\n- 失败影响面：{例如仅影响当前区块、导致整页白屏、或涉及资金与订单不可丢失}\n- 可接受的兜底体验：{例如骨架屏占位、回退到本地缓存旧数据、轻量 Toast 提示、保留人工重试入口}\n\n# 你的具体任务\n第一步，穷举该场景下最可能的三类失败：运行时异常（组件抛错、空指针）、网络异常（超时、断网、网关 5xx、限流 429）、业务逻辑异常（接口返回约定错误码）。对每类说明触发条件与典型表现。\n第二步，给出错误边界（Error Boundary）的包裹范围与捕获位置，区分哪些错误能被边界捕获、哪些必须在事件回调里单独 try-catch。\n第三步，设计重试策略：明确重试触发条件、最大重试次数、退避算法（固定间隔、指数退避、带抖动的指数退避）、是否仅对幂等请求重试、是否区分登录态失效做特殊处理。\n第四步，给出降级方案：失败时展示什么占位 UI、是否回退到本地缓存、是否需要人工兜底入口、对资金类操作如何保证不丢请求。\n第五步，输出一段可直接使用的核心代码骨架（TypeScript），包含错误边界组件、带指数退避的重试请求封装、以及全局错误上报埋点示例，关键行附中文注释。\n\n# 输出格式\n请严格按以下结构输出：\n1. 失败分类与捕获点清单（用表格，含失败类型、触发条件、捕获位置）\n2. 重试参数表（次数、退避算法、是否幂等、特殊分支）\n3. 降级决策树（用文字描述判断分支）\n4. 可直接复制的代码块（TypeScript，含注释，分三个文件片段）\n5. 上线前必做的三条核对项（覆盖监控、回滚、压测）\n\n务必保证代码骨架真实可运行、注释清楚，让中级前端工程师无需额外搜索就能照着接进项目。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-237.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"前端错误边界与降级重试策略生成器","item":"https://caelusmv.github.io/prompt-hub/prompt/g-237.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"前端错误边界与降级重试策略生成器","description":"面向前端工程师，基于业务场景与技术栈一次性产出错误边界、重试与降级落地方案及可运行代码骨架。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-24","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"前端,错误处理,重试,降级,稳定性,TypeScript","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位拥有十年经验的资深前端架构师，长期负责大型 Web 应用的稳定性与可用性建设，尤其擅长浏览器运行时错误、网络异常与优雅降级设计。现在，请基于我提供的业务场景与现有技术栈，产出一套结构清晰、可直接落地到代码里的「错误边界加降级加重试」策略方案，而不是泛泛而谈的原则。\n\n# 我提供的背景信息\n- 业务场景描述：{请在此填写，例如电商下单页的库存校验、大文件分片上传、首页实时榜单数据拉取}\n- 技术栈：{例如 React 18 与 TypeScript、Axios 请求库、自研 BFF 网关、Sentry 监控}\n- 失败影响面：{例如仅影响当前区块、导致整页白屏、或涉及资金与订单不可丢失}\n- 可接受的兜底体验：{例如骨架屏占位、回退到本地缓存旧数据、轻量 Toast 提示、保留人工重试入口}\n\n# 你的具体任务\n第一步，穷举该场景下最可能的三类失败：运行时异常（组件抛错、空指针）、网络异常（超时、断网、网关 5xx、限流 429）、业务逻辑异常（接口返回约定错误码）。对每类说明触发条件与典型表现。\n第二步，给出错误边界（Error Boundary）的包裹范围与捕获位置，区分哪些错误能被边界捕获、哪些必须在事件回调里单独 try-catch。\n第三步，设计重试策略：明确重试触发条件、最大重试次数、退避算法（固定间隔、指数退避、带抖动的指数退避）、是否仅对幂等请求重试、是否区分登录态失效做特殊处理。\n第四步，给出降级方案：失败时展示什么占位 UI、是否回退到本地缓存、是否需要人工兜底入口、对资金类操作如何保证不丢请求。\n第五步，输出一段可直接使用的核心代码骨架（TypeScript），包含错误边界组件、带指数退避的重试请求封装、以及全局错误上报埋点示例，关键行附中文注释。\n\n# 输出格式\n请严格按以下结构输出：\n1. 失败分类与捕获点清单（用表格，含失败类型、触发条件、捕获位置）\n2. 重试参数表（次数、退避算法、是否幂等、特殊分支）\n3. 降级决策树（用文字描述判断分支）\n4. 可直接复制的代码块（TypeScript，含注释，分三个文件片段）\n5. 上线前必做的三条核对项（覆盖监控、回滚、压测）\n\n务必保证代码骨架真实可运行、注释清楚，让中级前端工程师无需额外搜索就能照着接进项目。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-237.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"前端错误边界与降级重试策略生成器","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-237.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -103,7 +103,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

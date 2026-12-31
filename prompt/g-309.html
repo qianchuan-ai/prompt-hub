@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>小程序分包加载优化建议 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="分析小程序主包体积瓶颈，给出分包拆分与预下载的落地建议。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-309.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-309.html">
 <meta property="og:title" content="小程序分包加载优化建议 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="分析小程序主包体积瓶颈，给出分包拆分与预下载的落地建议。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-309.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-309.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="小程序分包加载优化建议 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="分析小程序主包体积瓶颈，给出分包拆分与预下载的落地建议。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"小程序分包加载优化建议","description":"分析小程序主包体积瓶颈，给出分包拆分与预下载的落地建议。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-08-01","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"编程,小程序,性能优化,分包,前端","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名熟悉微信小程序性能优化的前端工程师，请针对我的小程序给出分包加载优化方案。\n\n【我提供的信息】\n1. 当前主包体积与分包体积（请填写具体数值或截图中的关键数字）。\n2. 页面与功能模块的清单，以及各模块的访问频率。\n3. 首屏必须加载的核心功能有哪些。\n\n【分析要求】\n1. 指出主包体积超限或接近上限的根因（例如把非首屏组件、大图、第三方库打进了主包）。\n2. 给出分包拆分建议：哪些页面应划入独立分包，哪些可放入「独立分包」以脱离主包依赖。\n3. 设计预下载策略：在用户进入高频页面前，用 preloadRule 提前下载对应分包。\n4. 列出可移除或延迟加载的资源（如首屏非必需插件、大体积图标字体）。\n\n【输出格式】先给出一份优化清单（按收益从高到低排序，每条含改动点与预期体积收益），再给出一份 preloadRule 配置示例与分包 app.json 片段，并说明验证方式（真机预览查看分包加载耗时）。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-309.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"小程序分包加载优化建议","item":"https://caelusmv.github.io/prompt-hub/prompt/g-309.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"小程序分包加载优化建议","description":"分析小程序主包体积瓶颈，给出分包拆分与预下载的落地建议。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-08-01","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"编程,小程序,性能优化,分包,前端","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名熟悉微信小程序性能优化的前端工程师，请针对我的小程序给出分包加载优化方案。\n\n【我提供的信息】\n1. 当前主包体积与分包体积（请填写具体数值或截图中的关键数字）。\n2. 页面与功能模块的清单，以及各模块的访问频率。\n3. 首屏必须加载的核心功能有哪些。\n\n【分析要求】\n1. 指出主包体积超限或接近上限的根因（例如把非首屏组件、大图、第三方库打进了主包）。\n2. 给出分包拆分建议：哪些页面应划入独立分包，哪些可放入「独立分包」以脱离主包依赖。\n3. 设计预下载策略：在用户进入高频页面前，用 preloadRule 提前下载对应分包。\n4. 列出可移除或延迟加载的资源（如首屏非必需插件、大体积图标字体）。\n\n【输出格式】先给出一份优化清单（按收益从高到低排序，每条含改动点与预期体积收益），再给出一份 preloadRule 配置示例与分包 app.json 片段，并说明验证方式（真机预览查看分包加载耗时）。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-309.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"小程序分包加载优化建议","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-309.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -93,7 +93,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Go 并发限流中间件设计 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="为 HTTP 服务设计基于令牌桶的并发限流中间件，兼顾正确性与可读性。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-308.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-308.html">
 <meta property="og:title" content="Go 并发限流中间件设计 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="为 HTTP 服务设计基于令牌桶的并发限流中间件，兼顾正确性与可读性。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-308.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-308.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Go 并发限流中间件设计 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="为 HTTP 服务设计基于令牌桶的并发限流中间件，兼顾正确性与可读性。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Go 并发限流中间件设计","description":"为 HTTP 服务设计基于令牌桶的并发限流中间件，兼顾正确性与可读性。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-08-01","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"编程,Go,并发,限流,中间件,高可用","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名精通 Go 语言高并发编程的后端工程师，请为我的 HTTP 服务设计一个并发限流中间件。\n\n【需求】\n1. 使用 Go 标准库 golang.org/x/time/rate 或等价的令牌桶算法实现限流。\n2. 支持按客户端标识（例如请求头中的用户标识或 IP）做独立限流，避免单个用户压垮全局。\n3. 限流参数（每秒令牌数、突发容量）可配置，并能从环境变量或配置文件读取。\n4. 被限流的请求返回规范的 429 状态码与 Retry-After 头。\n\n【设计约束】\n1. 中间件需以 net/http 的 Handler 装饰器形式实现，便于挂载到既有路由。\n2. 注意并发安全：限流器的存取需使用 sync.Map 或带锁的映射，避免竞态。\n3. 给出清晰的错误处理与上下文取消（context）处理，防止请求取消后仍然消耗令牌。\n4. 代码需包含必要的中文注释，说明关键并发点和性能注意项。\n\n【输出格式】先给出可运行的完整代码（含中间件函数、限流器管理、主函数示例），再给出一段中文说明，解释令牌桶参数如何根据业务峰值估算，以及压测时需关注的指标。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-308.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"Go 并发限流中间件设计","item":"https://caelusmv.github.io/prompt-hub/prompt/g-308.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Go 并发限流中间件设计","description":"为 HTTP 服务设计基于令牌桶的并发限流中间件，兼顾正确性与可读性。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-08-01","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"编程,Go,并发,限流,中间件,高可用","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名精通 Go 语言高并发编程的后端工程师，请为我的 HTTP 服务设计一个并发限流中间件。\n\n【需求】\n1. 使用 Go 标准库 golang.org/x/time/rate 或等价的令牌桶算法实现限流。\n2. 支持按客户端标识（例如请求头中的用户标识或 IP）做独立限流，避免单个用户压垮全局。\n3. 限流参数（每秒令牌数、突发容量）可配置，并能从环境变量或配置文件读取。\n4. 被限流的请求返回规范的 429 状态码与 Retry-After 头。\n\n【设计约束】\n1. 中间件需以 net/http 的 Handler 装饰器形式实现，便于挂载到既有路由。\n2. 注意并发安全：限流器的存取需使用 sync.Map 或带锁的映射，避免竞态。\n3. 给出清晰的错误处理与上下文取消（context）处理，防止请求取消后仍然消耗令牌。\n4. 代码需包含必要的中文注释，说明关键并发点和性能注意项。\n\n【输出格式】先给出可运行的完整代码（含中间件函数、限流器管理、主函数示例），再给出一段中文说明，解释令牌桶参数如何根据业务峰值估算，以及压测时需关注的指标。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-308.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"Go 并发限流中间件设计","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-308.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -94,7 +94,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>可观测性埋点设计规范 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="按业务目标设计日志、指标、链路三类埋点与告警阈值">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-139.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-139.html">
 <meta property="og:title" content="可观测性埋点设计规范 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="按业务目标设计日志、指标、链路三类埋点与告警阈值">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-139.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-139.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="可观测性埋点设计规范 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="按业务目标设计日志、指标、链路三类埋点与告警阈值">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"可观测性埋点设计规范","description":"按业务目标设计日志、指标、链路三类埋点与告警阈值","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-14","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"可观测性,埋点,监控,告警","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位站点可靠性工程师。请为系统「{系统模块与核心链路}」设计一套可观测性埋点规范。\n请按三类信号分别给出要求：\n一、日志：明确必须采集的字段（traceId、用户标识、耗时、结果码），给出结构化日志的推荐键名与敏感信息脱敏规则，说明哪些日志该采样而非全量；\n二、指标：列出关键 RED 指标（请求数、错误率、耗时分布）与业务指标，给出采集粒度与聚合窗口，避免指标爆炸；\n三、链路追踪：标注需要在哪些边界注入与透传上下文，说明跨服务调用的关键 span 命名约定。\n四、告警：为上述指标设定分级阈值（警告、严重），给出静默期与去重策略，避免告警风暴；同时写明每条告警对应的处置动作。\n要求：兼顾排查效率与存储成本，标注哪些埋点属于长期保留、哪些可短期丢弃。最后给出一份埋点评审检查单。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-139.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"可观测性埋点设计规范","item":"https://caelusmv.github.io/prompt-hub/prompt/g-139.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"可观测性埋点设计规范","description":"按业务目标设计日志、指标、链路三类埋点与告警阈值","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-14","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"可观测性,埋点,监控,告警","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位站点可靠性工程师。请为系统「{系统模块与核心链路}」设计一套可观测性埋点规范。\n请按三类信号分别给出要求：\n一、日志：明确必须采集的字段（traceId、用户标识、耗时、结果码），给出结构化日志的推荐键名与敏感信息脱敏规则，说明哪些日志该采样而非全量；\n二、指标：列出关键 RED 指标（请求数、错误率、耗时分布）与业务指标，给出采集粒度与聚合窗口，避免指标爆炸；\n三、链路追踪：标注需要在哪些边界注入与透传上下文，说明跨服务调用的关键 span 命名约定。\n四、告警：为上述指标设定分级阈值（警告、严重），给出静默期与去重策略，避免告警风暴；同时写明每条告警对应的处置动作。\n要求：兼顾排查效率与存储成本，标注哪些埋点属于长期保留、哪些可短期丢弃。最后给出一份埋点评审检查单。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-139.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"可观测性埋点设计规范","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-139.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -86,7 +86,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

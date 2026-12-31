@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>数据清洗 ETL 脚本生成 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="把混乱原始数据整理成干净可分析表的脚本">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-148.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-148.html">
 <meta property="og:title" content="数据清洗 ETL 脚本生成 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="把混乱原始数据整理成干净可分析表的脚本">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-148.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-148.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="数据清洗 ETL 脚本生成 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="把混乱原始数据整理成干净可分析表的脚本">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"数据清洗 ETL 脚本生成","description":"把混乱原始数据整理成干净可分析表的脚本","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-15","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"数据清洗,ETL,pandas,数据分析","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位数据分析工程师。请根据需求「{清洗目标，例如：把一份混乱的销售流水 Excel 整理成可按地区汇总的干净表}」生成一份可直接运行的数据清洗脚本（语言：{Python / SQL}）。请按以下结构输出：\n\n一、问题理解：先复述这份原始数据有哪些脏点，例如空值、重复行、格式不一致、编码乱码、异常值、单位不统一等。\n\n二、清洗目标：明确清洗后要得到什么结构，列出字段名、类型，并保证一行一条记录。\n\n三、处理步骤：逐条列出清洗规则，例如删除重复、填充或丢弃空值、统一日期与金额格式、去除首尾空格、按业务规则修正异常值；每条规则说明作用与潜在风险。\n\n四、完整代码：给出带中文注释的可运行脚本，包含读取、清洗、校验、导出四个阶段；对关键函数说明输入与输出。\n\n五、验证方法：给出如何核对清洗结果是否正确的几条检查，例如行数核对、抽样比对、汇总求和。\n\n要求：代码可直接运行，优先使用 pandas 或标准库，避免引入冷门依赖；对不确定如何处理的数据给出明确标注，而不是悄悄丢弃。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-148.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"数据清洗 ETL 脚本生成","item":"https://caelusmv.github.io/prompt-hub/prompt/g-148.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"数据清洗 ETL 脚本生成","description":"把混乱原始数据整理成干净可分析表的脚本","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-15","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"数据清洗,ETL,pandas,数据分析","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位数据分析工程师。请根据需求「{清洗目标，例如：把一份混乱的销售流水 Excel 整理成可按地区汇总的干净表}」生成一份可直接运行的数据清洗脚本（语言：{Python / SQL}）。请按以下结构输出：\n\n一、问题理解：先复述这份原始数据有哪些脏点，例如空值、重复行、格式不一致、编码乱码、异常值、单位不统一等。\n\n二、清洗目标：明确清洗后要得到什么结构，列出字段名、类型，并保证一行一条记录。\n\n三、处理步骤：逐条列出清洗规则，例如删除重复、填充或丢弃空值、统一日期与金额格式、去除首尾空格、按业务规则修正异常值；每条规则说明作用与潜在风险。\n\n四、完整代码：给出带中文注释的可运行脚本，包含读取、清洗、校验、导出四个阶段；对关键函数说明输入与输出。\n\n五、验证方法：给出如何核对清洗结果是否正确的几条检查，例如行数核对、抽样比对、汇总求和。\n\n要求：代码可直接运行，优先使用 pandas 或标准库，避免引入冷门依赖；对不确定如何处理的数据给出明确标注，而不是悄悄丢弃。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-148.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"数据清洗 ETL 脚本生成","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-148.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -92,7 +92,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

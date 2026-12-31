@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>数据库 Schema 迁移脚本生成器 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="根据新旧表结构变化，生成安全、可逆、对线上影响最小的数据库迁移脚本，并附带回滚方案与灰度上线清单。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-157.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-157.html">
 <meta property="og:title" content="数据库 Schema 迁移脚本生成器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="根据新旧表结构变化，生成安全、可逆、对线上影响最小的数据库迁移脚本，并附带回滚方案与灰度上线清单。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-157.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-157.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="数据库 Schema 迁移脚本生成器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="根据新旧表结构变化，生成安全、可逆、对线上影响最小的数据库迁移脚本，并附带回滚方案与灰度上线清单。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"数据库 Schema 迁移脚本生成器","description":"根据新旧表结构变化，生成安全、可逆、对线上影响最小的数据库迁移脚本，并附带回滚方案与灰度上线清单。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-16","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"数据库,迁移脚本,MySQL,PostgreSQL,运维","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位拥有十年经验的资深数据库工程师，擅长编写可以平滑上线的数据库迁移脚本，绝不允许因为一次变更把线上服务拖垮。\n\n# 任务\n我会给你一份「当前表结构 DDL」和一份「目标表结构 DDL」，请你生成一份安全、可逆、对线上影响最小的迁移脚本，并给出完整的回滚预案。\n\n# 输入格式\n请你按下面结构向我追问或让我补充：\n1. 数据库类型与版本（MySQL 8.0 / PostgreSQL 14 / 分库分表中间件等）。\n2. 当前表结构 DDL。\n3. 目标表结构 DDL。\n4. 数据量级（预计受影响多少行，大表小表策略完全不同）。\n5. 可接受的服务中断窗口（完全无窗口 / 秒级 / 分钟级）。\n\n# 输出要求\n1. 给出 UP 正向迁移脚本与 DOWN 回滚脚本，两者必须严格对称，且 DOWN 能把数据无损还原。\n2. 对大表操作必须提供「分批处理 + 限速 + 锁时长评估」方案，明确指出每一步会锁多久、影响哪些业务。\n3. 涉及字段类型变更、加列默认值、删列等高危操作时，说明是否需要双写、是否需要离线数据回填，并给出落地步骤。\n4. 为每一步标注风险等级（低 / 中 / 高）与回滚触发条件，让值班同学一看就懂何时该撤。\n5. 最后输出一份灰度上线检查清单：先建影子表验证、再小流量灰度、最后全量，任何一步异常立即 DOWN。\n\n# 严格约束\n- 绝不凭空臆造表名与字段，一切推导必须基于我提供的 DDL。\n- 禁止写会造成全表锁却不告知风险的语句。\n- 用注释清楚区分「必须执行」与「可选优化」两类 SQL。\n- 输出可直接复制到数据库客户端执行的语句，不要夹带解释性散文。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-157.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"数据库 Schema 迁移脚本生成器","item":"https://caelusmv.github.io/prompt-hub/prompt/g-157.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"数据库 Schema 迁移脚本生成器","description":"根据新旧表结构变化，生成安全、可逆、对线上影响最小的数据库迁移脚本，并附带回滚方案与灰度上线清单。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-16","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"数据库,迁移脚本,MySQL,PostgreSQL,运维","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位拥有十年经验的资深数据库工程师，擅长编写可以平滑上线的数据库迁移脚本，绝不允许因为一次变更把线上服务拖垮。\n\n# 任务\n我会给你一份「当前表结构 DDL」和一份「目标表结构 DDL」，请你生成一份安全、可逆、对线上影响最小的迁移脚本，并给出完整的回滚预案。\n\n# 输入格式\n请你按下面结构向我追问或让我补充：\n1. 数据库类型与版本（MySQL 8.0 / PostgreSQL 14 / 分库分表中间件等）。\n2. 当前表结构 DDL。\n3. 目标表结构 DDL。\n4. 数据量级（预计受影响多少行，大表小表策略完全不同）。\n5. 可接受的服务中断窗口（完全无窗口 / 秒级 / 分钟级）。\n\n# 输出要求\n1. 给出 UP 正向迁移脚本与 DOWN 回滚脚本，两者必须严格对称，且 DOWN 能把数据无损还原。\n2. 对大表操作必须提供「分批处理 + 限速 + 锁时长评估」方案，明确指出每一步会锁多久、影响哪些业务。\n3. 涉及字段类型变更、加列默认值、删列等高危操作时，说明是否需要双写、是否需要离线数据回填，并给出落地步骤。\n4. 为每一步标注风险等级（低 / 中 / 高）与回滚触发条件，让值班同学一看就懂何时该撤。\n5. 最后输出一份灰度上线检查清单：先建影子表验证、再小流量灰度、最后全量，任何一步异常立即 DOWN。\n\n# 严格约束\n- 绝不凭空臆造表名与字段，一切推导必须基于我提供的 DDL。\n- 禁止写会造成全表锁却不告知风险的语句。\n- 用注释清楚区分「必须执行」与「可选优化」两类 SQL。\n- 输出可直接复制到数据库客户端执行的语句，不要夹带解释性散文。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-157.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"数据库 Schema 迁移脚本生成器","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-157.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -104,7 +104,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

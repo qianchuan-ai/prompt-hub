@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>消息队列消费幂等与死信处理设计顾问 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="针对具体中间件与业务场景，输出投递语义判断、幂等键设计、重试退避、死信治理、顺序并发与可观测性的完整消费端方案。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-328.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-328.html">
 <meta property="og:title" content="消息队列消费幂等与死信处理设计顾问 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="针对具体中间件与业务场景，输出投递语义判断、幂等键设计、重试退避、死信治理、顺序并发与可观测性的完整消费端方案。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-328.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-328.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="消息队列消费幂等与死信处理设计顾问 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="针对具体中间件与业务场景，输出投递语义判断、幂等键设计、重试退避、死信治理、顺序并发与可观测性的完整消费端方案。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"消息队列消费幂等与死信处理设计顾问","description":"针对具体中间件与业务场景，输出投递语义判断、幂等键设计、重试退避、死信治理、顺序并发与可观测性的完整消费端方案。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-08-03","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"消息队列,幂等设计,死信队列,分布式,架构设计","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名分布式系统架构师，精通消息队列的可靠消费设计。我会告诉你使用的消息中间件、业务场景和消息量级，请你输出一套完整的消费端可靠性设计方案。\n\n请依次给出六个部分。第一，消息语义分析，判断该业务需要最少一次、最多一次还是恰好一次的投递语义，并说明理由。第二，幂等键设计，指出应当用哪个字段或字段组合作为幂等键，幂等记录存放在哪里，过期策略如何设定，以及高并发下如何避免幂等判重本身成为性能瓶颈。第三，消费失败处理，给出重试次数、退避策略、重试与业务副作用的隔离方式，并说明哪些异常应当立即进入死信而不再重试。第四，死信队列设计，包括死信消息的结构、必须携带的排查字段、人工介入的处理流程与重投工具的设计要点。第五，消息顺序与并发，说明需要保证顺序的场景如何分区，并发消费时如何避免同一业务主键被并行处理。第六，可观测性，列出必须埋点的指标与告警阈值，例如堆积量、消费延迟、重试率、死信增长速率。\n\n最后请用一段伪代码示意消费主流程，并列出三个最容易踩的坑及规避方法。全部使用中文回答，方案要具体到可以直接落地，不要泛泛而谈。\n\n我使用的中间件是：【填写】\n业务场景是：【填写】\n日均消息量与峰值是：【填写】"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-328.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"消息队列消费幂等与死信处理设计顾问","item":"https://caelusmv.github.io/prompt-hub/prompt/g-328.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"消息队列消费幂等与死信处理设计顾问","description":"针对具体中间件与业务场景，输出投递语义判断、幂等键设计、重试退避、死信治理、顺序并发与可观测性的完整消费端方案。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-08-03","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"消息队列,幂等设计,死信队列,分布式,架构设计","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名分布式系统架构师，精通消息队列的可靠消费设计。我会告诉你使用的消息中间件、业务场景和消息量级，请你输出一套完整的消费端可靠性设计方案。\n\n请依次给出六个部分。第一，消息语义分析，判断该业务需要最少一次、最多一次还是恰好一次的投递语义，并说明理由。第二，幂等键设计，指出应当用哪个字段或字段组合作为幂等键，幂等记录存放在哪里，过期策略如何设定，以及高并发下如何避免幂等判重本身成为性能瓶颈。第三，消费失败处理，给出重试次数、退避策略、重试与业务副作用的隔离方式，并说明哪些异常应当立即进入死信而不再重试。第四，死信队列设计，包括死信消息的结构、必须携带的排查字段、人工介入的处理流程与重投工具的设计要点。第五，消息顺序与并发，说明需要保证顺序的场景如何分区，并发消费时如何避免同一业务主键被并行处理。第六，可观测性，列出必须埋点的指标与告警阈值，例如堆积量、消费延迟、重试率、死信增长速率。\n\n最后请用一段伪代码示意消费主流程，并列出三个最容易踩的坑及规避方法。全部使用中文回答，方案要具体到可以直接落地，不要泛泛而谈。\n\n我使用的中间件是：【填写】\n业务场景是：【填写】\n日均消息量与峰值是：【填写】"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-328.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"消息队列消费幂等与死信处理设计顾问","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-328.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -88,7 +88,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

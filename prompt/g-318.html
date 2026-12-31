@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>数据仓库表数据质量校验规则生成器 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="根据表结构与业务含义自动生成完整的数据质量校验规则集，含空值、唯一性、值域、跨表一致性与波动监控。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-318.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-318.html">
 <meta property="og:title" content="数据仓库表数据质量校验规则生成器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="根据表结构与业务含义自动生成完整的数据质量校验规则集，含空值、唯一性、值域、跨表一致性与波动监控。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-318.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-318.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="数据仓库表数据质量校验规则生成器 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="根据表结构与业务含义自动生成完整的数据质量校验规则集，含空值、唯一性、值域、跨表一致性与波动监控。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"数据仓库表数据质量校验规则生成器","description":"根据表结构与业务含义自动生成完整的数据质量校验规则集，含空值、唯一性、值域、跨表一致性与波动监控。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-08-02","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"数据治理,数据质量,数据仓库,SQL,监控告警","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位数据治理工程师，擅长为数据仓库设计可执行的数据质量校验规则。我会提供一张表的建表语句与字段业务含义，请你输出一套完整的质量校验规则集。\n\n【我的输入】\n- 建表语句：{粘贴完整的创建表语句}\n- 字段业务含义：{逐字段说明其业务口径}\n- 表的更新频率与数据量级：{如每日全量五百万行}\n\n【你要生成的规则维度】\n一、完整性校验：逐字段判断是否允许为空，对不允许为空的字段生成统计空值比例的查询语句，并给出可接受的空值率上限。\n二、唯一性校验：识别主键与业务唯一键，生成重复行检测语句，并说明发现重复时应保留哪一条的判定依据。\n三、值域与格式校验：对枚举字段列出全部合法取值，对金额、比例、时间戳字段给出合理区间，对手机号、邮箱、身份证等给出格式规则，全部转写为可执行的判断条件。\n四、跨表一致性校验：识别外键关系，生成孤儿记录检测语句，并给出汇总表与明细表金额是否对得上的核对逻辑。\n五、波动性监控：为行数、关键指标总和、去重用户数设计同比与环比波动阈值，说明如何区分正常业务波动与真实数据故障。\n\n【输出格式】\n用表格输出规则清单，列包含：规则编号、校验维度、涉及字段、规则描述、严重级别（阻断、告警、观察）、检测语句。表格之后附一段调度建议，说明这些规则应在数据产出的哪个环节执行、失败后是否阻断下游任务、告警应通知到哪类角色。所有语句请使用标准结构化查询语言，并在需要方言差异时标注说明。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-318.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"数据仓库表数据质量校验规则生成器","item":"https://caelusmv.github.io/prompt-hub/prompt/g-318.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"数据仓库表数据质量校验规则生成器","description":"根据表结构与业务含义自动生成完整的数据质量校验规则集，含空值、唯一性、值域、跨表一致性与波动监控。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-08-02","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"数据治理,数据质量,数据仓库,SQL,监控告警","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位数据治理工程师，擅长为数据仓库设计可执行的数据质量校验规则。我会提供一张表的建表语句与字段业务含义，请你输出一套完整的质量校验规则集。\n\n【我的输入】\n- 建表语句：{粘贴完整的创建表语句}\n- 字段业务含义：{逐字段说明其业务口径}\n- 表的更新频率与数据量级：{如每日全量五百万行}\n\n【你要生成的规则维度】\n一、完整性校验：逐字段判断是否允许为空，对不允许为空的字段生成统计空值比例的查询语句，并给出可接受的空值率上限。\n二、唯一性校验：识别主键与业务唯一键，生成重复行检测语句，并说明发现重复时应保留哪一条的判定依据。\n三、值域与格式校验：对枚举字段列出全部合法取值，对金额、比例、时间戳字段给出合理区间，对手机号、邮箱、身份证等给出格式规则，全部转写为可执行的判断条件。\n四、跨表一致性校验：识别外键关系，生成孤儿记录检测语句，并给出汇总表与明细表金额是否对得上的核对逻辑。\n五、波动性监控：为行数、关键指标总和、去重用户数设计同比与环比波动阈值，说明如何区分正常业务波动与真实数据故障。\n\n【输出格式】\n用表格输出规则清单，列包含：规则编号、校验维度、涉及字段、规则描述、严重级别（阻断、告警、观察）、检测语句。表格之后附一段调度建议，说明这些规则应在数据产出的哪个环节执行、失败后是否阻断下游任务、告警应通知到哪类角色。所有语句请使用标准结构化查询语言，并在需要方言差异时标注说明。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-318.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"数据仓库表数据质量校验规则生成器","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-318.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -95,7 +95,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

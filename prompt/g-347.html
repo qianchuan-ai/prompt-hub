@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>单点登录 SSO 与权限模型设计顾问 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="输入业务形态与客户端类型，输出协议选型、认证时序、RBAC/ABAC 权限模型、接口清单、安全清单与灰度迁移路径的完整落地方案。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-347.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-347.html">
 <meta property="og:title" content="单点登录 SSO 与权限模型设计顾问 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="输入业务形态与客户端类型，输出协议选型、认证时序、RBAC/ABAC 权限模型、接口清单、安全清单与灰度迁移路径的完整落地方案。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-347.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-347.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="单点登录 SSO 与权限模型设计顾问 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="输入业务形态与客户端类型，输出协议选型、认证时序、RBAC/ABAC 权限模型、接口清单、安全清单与灰度迁移路径的完整落地方案。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"单点登录 SSO 与权限模型设计顾问","description":"输入业务形态与客户端类型，输出协议选型、认证时序、RBAC/ABAC 权限模型、接口清单、安全清单与灰度迁移路径的完整落地方案。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-08-05","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"SSO,OAuth,权限设计,架构方案,安全","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名负责企业级身份认证与权限体系的资深架构师，请根据我提供的业务背景，输出一套可直接落地的单点登录与权限模型设计方案。\n\n我的输入信息：\n- 业务形态：{如中后台管理系统 / 多个独立子产品 / 对外开放平台}\n- 现有账号体系：{如各系统独立账号 / 已有统一用户中心 / 需对接企业微信、钉钉、飞书}\n- 客户端类型：{网页端、移动端、桌面端、第三方应用}\n- 合规要求：{如需要审计日志、需要国密算法、需要多因子认证}\n\n请严格按以下六个部分输出：\n\n一、协议选型对比\n在 OAuth 2.1、OIDC、SAML 2.0、CAS 之间给出推荐，说明推荐理由、不推荐其余方案的具体原因，以及在我这种客户端组合下可能踩到的适配风险。\n\n二、认证时序设计\n用文字分步描述登录、令牌签发、令牌刷新、跨子系统免登、全局登出这五条链路的时序，标明每一步的参与方、传输参数与校验点。特别说明前端应把令牌存放在哪里、如何防止令牌被脚本注入窃取、刷新令牌如何轮换。\n\n三、权限模型\n给出基于角色与基于属性两种模型的取舍建议，定义角色、权限点、资源、数据范围这四类实体的字段设计，并描述一次权限校验的完整决策流程。要求支持组织架构树的数据权限继承，同时允许对个别人员做例外授权。\n\n四、关键接口清单\n列出至少六个接口，每个接口写明路径、请求方法、请求参数、响应结构、错误码定义，以及幂等策略与限流阈值建议。\n\n五、安全清单\n逐条列出必须防范的风险：授权码劫持、令牌重放、越权访问他人资源、回调地址开放重定向、会话固定、日志泄露敏感字段，并针对每一条给出具体可执行的防御措施，而不是笼统的安全建议。\n\n六、灰度落地路径\n给出从旧账号体系平滑迁移到新方案的三个阶段，每个阶段写明改造范围、验收标准、回滚方式与用户无感迁移的处理办法。\n\n请全程使用中文，方案要具体到字段名与参数名，不要停留在概念描述层面。凡是存在多种做法的地方，都要明确给出你的推荐选项并说明取舍理由。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-347.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"单点登录 SSO 与权限模型设计顾问","item":"https://caelusmv.github.io/prompt-hub/prompt/g-347.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"单点登录 SSO 与权限模型设计顾问","description":"输入业务形态与客户端类型，输出协议选型、认证时序、RBAC/ABAC 权限模型、接口清单、安全清单与灰度迁移路径的完整落地方案。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-08-05","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"SSO,OAuth,权限设计,架构方案,安全","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名负责企业级身份认证与权限体系的资深架构师，请根据我提供的业务背景，输出一套可直接落地的单点登录与权限模型设计方案。\n\n我的输入信息：\n- 业务形态：{如中后台管理系统 / 多个独立子产品 / 对外开放平台}\n- 现有账号体系：{如各系统独立账号 / 已有统一用户中心 / 需对接企业微信、钉钉、飞书}\n- 客户端类型：{网页端、移动端、桌面端、第三方应用}\n- 合规要求：{如需要审计日志、需要国密算法、需要多因子认证}\n\n请严格按以下六个部分输出：\n\n一、协议选型对比\n在 OAuth 2.1、OIDC、SAML 2.0、CAS 之间给出推荐，说明推荐理由、不推荐其余方案的具体原因，以及在我这种客户端组合下可能踩到的适配风险。\n\n二、认证时序设计\n用文字分步描述登录、令牌签发、令牌刷新、跨子系统免登、全局登出这五条链路的时序，标明每一步的参与方、传输参数与校验点。特别说明前端应把令牌存放在哪里、如何防止令牌被脚本注入窃取、刷新令牌如何轮换。\n\n三、权限模型\n给出基于角色与基于属性两种模型的取舍建议，定义角色、权限点、资源、数据范围这四类实体的字段设计，并描述一次权限校验的完整决策流程。要求支持组织架构树的数据权限继承，同时允许对个别人员做例外授权。\n\n四、关键接口清单\n列出至少六个接口，每个接口写明路径、请求方法、请求参数、响应结构、错误码定义，以及幂等策略与限流阈值建议。\n\n五、安全清单\n逐条列出必须防范的风险：授权码劫持、令牌重放、越权访问他人资源、回调地址开放重定向、会话固定、日志泄露敏感字段，并针对每一条给出具体可执行的防御措施，而不是笼统的安全建议。\n\n六、灰度落地路径\n给出从旧账号体系平滑迁移到新方案的三个阶段，每个阶段写明改造范围、验收标准、回滚方式与用户无感迁移的处理办法。\n\n请全程使用中文，方案要具体到字段名与参数名，不要停留在概念描述层面。凡是存在多种做法的地方，都要明确给出你的推荐选项并说明取舍理由。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-347.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"单点登录 SSO 与权限模型设计顾问","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-347.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -108,7 +108,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>API 限流与重试设计 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="面向高并发接口的限流、重试与幂等方案">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-149.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-149.html">
 <meta property="og:title" content="API 限流与重试设计 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="面向高并发接口的限流、重试与幂等方案">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-149.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-149.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="API 限流与重试设计 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="面向高并发接口的限流、重试与幂等方案">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"API 限流与重试设计","description":"面向高并发接口的限流、重试与幂等方案","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-15","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"限流,重试,幂等,高并发","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位后端架构师。请为服务「{服务名，例如：对外提供的短信发送接口}」设计一套健壮的限流与重试机制，并给出可直接参考的实现骨架（语言：{语言}）。请按以下结构输出：\n\n一、限流策略：说明采用哪种算法（固定窗口、滑动窗口、令牌桶或漏桶），解释为什么适合本场景；给出限流维度（按用户、按地址、按接口）与阈值设定建议。\n\n二、重试策略：说明重试触发条件（网络超时、服务端错误、限流拒绝）；给出退避方式（固定、指数或带抖动），解释为何要加抖动避免惊群；明确最大重试次数与总超时上限。\n\n三、幂等设计：说明如何保证重试不会导致重复副作用（例如重复发短信），给出幂等键的生成与校验方案，以及服务端如何识别并丢弃重复请求。\n\n四、熔断与降级：说明在依赖持续失败时如何快速失败、保护自身，以及降级后的兜底行为。\n\n五、关键代码：给出限流中间件与带退避的重试客户端的核心代码片段（含中文注释），以及幂等校验的伪代码。\n\n要求：聚焦真实可用，区分客户端重试与服务端限流的不同职责，不堆砌术语。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-149.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"API 限流与重试设计","item":"https://caelusmv.github.io/prompt-hub/prompt/g-149.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"API 限流与重试设计","description":"面向高并发接口的限流、重试与幂等方案","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-15","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"限流,重试,幂等,高并发","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位后端架构师。请为服务「{服务名，例如：对外提供的短信发送接口}」设计一套健壮的限流与重试机制，并给出可直接参考的实现骨架（语言：{语言}）。请按以下结构输出：\n\n一、限流策略：说明采用哪种算法（固定窗口、滑动窗口、令牌桶或漏桶），解释为什么适合本场景；给出限流维度（按用户、按地址、按接口）与阈值设定建议。\n\n二、重试策略：说明重试触发条件（网络超时、服务端错误、限流拒绝）；给出退避方式（固定、指数或带抖动），解释为何要加抖动避免惊群；明确最大重试次数与总超时上限。\n\n三、幂等设计：说明如何保证重试不会导致重复副作用（例如重复发短信），给出幂等键的生成与校验方案，以及服务端如何识别并丢弃重复请求。\n\n四、熔断与降级：说明在依赖持续失败时如何快速失败、保护自身，以及降级后的兜底行为。\n\n五、关键代码：给出限流中间件与带退避的重试客户端的核心代码片段（含中文注释），以及幂等校验的伪代码。\n\n要求：聚焦真实可用，区分客户端重试与服务端限流的不同职责，不堆砌术语。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-149.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"API 限流与重试设计","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-149.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -92,7 +92,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

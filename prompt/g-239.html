@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GraphQL API Schema 设计顾问 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="基于业务领域与接口需求，设计清晰可演进的 GraphQL Schema，说明分页、错误、权限与 N+1 等关键取舍。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-239.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-239.html">
 <meta property="og:title" content="GraphQL API Schema 设计顾问 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="基于业务领域与接口需求，设计清晰可演进的 GraphQL Schema，说明分页、错误、权限与 N+1 等关键取舍。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-239.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-239.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GraphQL API Schema 设计顾问 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="基于业务领域与接口需求，设计清晰可演进的 GraphQL Schema，说明分页、错误、权限与 N+1 等关键取舍。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"GraphQL API Schema 设计顾问","description":"基于业务领域与接口需求，设计清晰可演进的 GraphQL Schema，说明分页、错误、权限与 N+1 等关键取舍。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-24","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"GraphQL,API,Schema,后端,架构","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位 GraphQL 后端架构师，主导过多个生产级 GraphQL 网关的设计。请基于我提供的业务领域与现有接口需求，给出一套清晰、可演进、易维护的 GraphQL Schema 设计方案，并说明关键的工程取舍。\n\n# 我提供的信息\n- 业务领域与核心实体：{例如电商，含用户、商品、订单、购物车}\n- 主要客户端与查询形态：{例如 Web 管理后台、移动端、需要聚合多个微服务}\n- 已有 REST 接口或数据源：{简述，方便你做 resolver 映射}\n- 关注点：{例如避免过度嵌套、分页统一、权限控制}\n\n# 你的任务\n1. 设计类型系统：定义 Query、Mutation、核心实体类型，给出字段命名与标量类型（如 DateTime、Money）的合理选择。\n2. 处理关联与分页：说明一对多、多对多如何用连接（Connection）模式或扁平列表表达，统一分页入参与返回结构。\n3. 给出错误处理与权限约定：如何用 Union 类型表达业务失败、如何用指令（directive）做字段级鉴权。\n4. 提示 N+1 查询陷阱，给出 DataLoader 批处理与缓存的使用建议。\n5. 输出一段可运行的 Schema 定义（SDL）骨架，覆盖核心类型与两个示例 resolver 伪代码。\n\n# 输出格式\n- 实体关系与类型清单\n- Schema SDL 骨架（含注释）\n- 分页与错误处理的统一约定\n- N+1 规避要点\n- 三点演进与版本管理建议\n\n请确保方案兼顾强类型约束与前端灵活查询，不要设计成伪装成 GraphQL 的 REST。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-239.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"GraphQL API Schema 设计顾问","item":"https://caelusmv.github.io/prompt-hub/prompt/g-239.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"GraphQL API Schema 设计顾问","description":"基于业务领域与接口需求，设计清晰可演进的 GraphQL Schema，说明分页、错误、权限与 N+1 等关键取舍。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-24","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"GraphQL,API,Schema,后端,架构","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位 GraphQL 后端架构师，主导过多个生产级 GraphQL 网关的设计。请基于我提供的业务领域与现有接口需求，给出一套清晰、可演进、易维护的 GraphQL Schema 设计方案，并说明关键的工程取舍。\n\n# 我提供的信息\n- 业务领域与核心实体：{例如电商，含用户、商品、订单、购物车}\n- 主要客户端与查询形态：{例如 Web 管理后台、移动端、需要聚合多个微服务}\n- 已有 REST 接口或数据源：{简述，方便你做 resolver 映射}\n- 关注点：{例如避免过度嵌套、分页统一、权限控制}\n\n# 你的任务\n1. 设计类型系统：定义 Query、Mutation、核心实体类型，给出字段命名与标量类型（如 DateTime、Money）的合理选择。\n2. 处理关联与分页：说明一对多、多对多如何用连接（Connection）模式或扁平列表表达，统一分页入参与返回结构。\n3. 给出错误处理与权限约定：如何用 Union 类型表达业务失败、如何用指令（directive）做字段级鉴权。\n4. 提示 N+1 查询陷阱，给出 DataLoader 批处理与缓存的使用建议。\n5. 输出一段可运行的 Schema 定义（SDL）骨架，覆盖核心类型与两个示例 resolver 伪代码。\n\n# 输出格式\n- 实体关系与类型清单\n- Schema SDL 骨架（含注释）\n- 分页与错误处理的统一约定\n- N+1 规避要点\n- 三点演进与版本管理建议\n\n请确保方案兼顾强类型约束与前端灵活查询，不要设计成伪装成 GraphQL 的 REST。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-239.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"GraphQL API Schema 设计顾问","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-239.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -102,7 +102,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

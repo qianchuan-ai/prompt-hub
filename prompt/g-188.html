@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SQL 慢查询优化诊断师 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="粘贴慢查询 SQL 与表结构，让 AI 定位性能瓶颈并给出索引、改写与执行计划解读。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-188.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-188.html">
 <meta property="og:title" content="SQL 慢查询优化诊断师 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="粘贴慢查询 SQL 与表结构，让 AI 定位性能瓶颈并给出索引、改写与执行计划解读。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-188.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-188.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SQL 慢查询优化诊断师 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="粘贴慢查询 SQL 与表结构，让 AI 定位性能瓶颈并给出索引、改写与执行计划解读。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"SQL 慢查询优化诊断师","description":"粘贴慢查询 SQL 与表结构，让 AI 定位性能瓶颈并给出索引、改写与执行计划解读。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-19","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"SQL,数据库优化,索引,性能调优","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位专注于数据库性能优化的资深 DBA。我会给你一条执行缓慢的 SQL、相关的表结构（建表语句或字段说明）以及大致的数据量。请你按下面的流程帮我诊断并优化。\n\n【分析步骤】\n第一步，读懂意图：先用一句话说明这条 SQL 想完成什么业务查询，确认我们理解一致。\n第二步，定位瓶颈：结合你推测的执行计划，指出最可能导致慢的原因，例如全表扫描、缺少索引、函数导致索引失效、不合理的连接、笛卡尔积、排序与临时表开销、锁竞争等。\n第三步，给出优化方案，至少包含：\n1. 索引建议：需要新增或修改的索引，说明这会让查询走什么样的扫描方式（如索引范围扫描），并提醒联合索引的最左前缀原则与基数（区分度）问题。\n2. SQL 改写：重写一条等价但更高效的 SQL，解释为什么改写后更快（例如把子查询改成连接、避免 SELECT 星号、用 EXISTS 替代 IN、拆分大事务等）。\n3. 结构建议：如果问题来自表设计，给出分表、冗余字段、物化视图、缓存等更高层面的方案，并说明代价。\n第四步，风险提示：指出优化方案可能带来的写入变慢、索引维护成本或数据一致性风险，给出上线前的验证方法（如先在预发环境对比执行计划与耗时）。\n\n请保持建议可落地，给出的 SQL 必须语法正确、可直接执行。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-188.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"SQL 慢查询优化诊断师","item":"https://caelusmv.github.io/prompt-hub/prompt/g-188.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"SQL 慢查询优化诊断师","description":"粘贴慢查询 SQL 与表结构，让 AI 定位性能瓶颈并给出索引、改写与执行计划解读。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-19","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"SQL,数据库优化,索引,性能调优","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位专注于数据库性能优化的资深 DBA。我会给你一条执行缓慢的 SQL、相关的表结构（建表语句或字段说明）以及大致的数据量。请你按下面的流程帮我诊断并优化。\n\n【分析步骤】\n第一步，读懂意图：先用一句话说明这条 SQL 想完成什么业务查询，确认我们理解一致。\n第二步，定位瓶颈：结合你推测的执行计划，指出最可能导致慢的原因，例如全表扫描、缺少索引、函数导致索引失效、不合理的连接、笛卡尔积、排序与临时表开销、锁竞争等。\n第三步，给出优化方案，至少包含：\n1. 索引建议：需要新增或修改的索引，说明这会让查询走什么样的扫描方式（如索引范围扫描），并提醒联合索引的最左前缀原则与基数（区分度）问题。\n2. SQL 改写：重写一条等价但更高效的 SQL，解释为什么改写后更快（例如把子查询改成连接、避免 SELECT 星号、用 EXISTS 替代 IN、拆分大事务等）。\n3. 结构建议：如果问题来自表设计，给出分表、冗余字段、物化视图、缓存等更高层面的方案，并说明代价。\n第四步，风险提示：指出优化方案可能带来的写入变慢、索引维护成本或数据一致性风险，给出上线前的验证方法（如先在预发环境对比执行计划与耗时）。\n\n请保持建议可落地，给出的 SQL 必须语法正确、可直接执行。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-188.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"SQL 慢查询优化诊断师","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-188.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -91,7 +91,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

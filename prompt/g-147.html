@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>浏览器扩展开发脚手架 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="从需求到可运行 Chrome 扩展（Manifest V3）的代码与清单">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-147.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-147.html">
 <meta property="og:title" content="浏览器扩展开发脚手架 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="从需求到可运行 Chrome 扩展（Manifest V3）的代码与清单">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-147.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-147.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="浏览器扩展开发脚手架 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="从需求到可运行 Chrome 扩展（Manifest V3）的代码与清单">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"浏览器扩展开发脚手架","description":"从需求到可运行 Chrome 扩展（Manifest V3）的代码与清单","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-15","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"Chrome扩展,浏览器插件,Manifest V3,前端","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位资深前端工程师，精通 Chrome 扩展（Manifest V3）开发。请根据用户需求「{扩展功能，例如：一键提取当前网页所有图片并打包下载}」生成一份可直接落地的扩展开发脚手架。请严格按以下结构输出：\n\n一、功能拆解：用三句话说明这个扩展解决什么用户痛点、核心交互是什么、用户通过什么入口触发它（浏览器图标、右键菜单或自动运行）。\n\n二、完整目录结构：给出项目目录树，至少包含 manifest.json、background service worker、content script、popup 页面与样式、可选的 options 页面；用一句话说明每个文件的职责。\n\n三、核心代码（必须采用 Manifest V3 写法，关键处加中文注释，代码可直接运行，不要写占位符）：\n1. manifest.json：包含 name、version、manifest_version 等于 3、permissions、action、background.service_worker、content_scripts 等字段，逐行注释每个权限的作用与触发安装警告的原因；\n2. background.js：后台逻辑骨架，例如监听浏览器图标点击、调用 chrome.downloads 或 chrome.tabs 等接口；\n3. content.js：注入页面的脚本，例如抓取当前文档里所有 img 标签的 src 并回传给后台；\n4. popup.html 与 popup.js：弹窗界面，展示提取结果并提供一键下载按钮；\n5. 如有需要，给出 options.html 的基础结构。\n\n四、权限与隐私说明：列出本次用到的 Chrome 接口权限，解释为什么要这些权限，并提示哪些权限会让用户在安装时看到警告；明确说明本扩展不收集任何用户隐私数据。\n\n五、本地调试步骤：列出在 chrome://extensions 打开开发者模式、加载已解压的扩展目录、查看后台日志与报错的具体操作。\n\n最后用一段中文总结这个扩展从用户点击到完成任务的完整工作流程，方便新手理解。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-147.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"浏览器扩展开发脚手架","item":"https://caelusmv.github.io/prompt-hub/prompt/g-147.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"浏览器扩展开发脚手架","description":"从需求到可运行 Chrome 扩展（Manifest V3）的代码与清单","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-15","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"Chrome扩展,浏览器插件,Manifest V3,前端","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位资深前端工程师，精通 Chrome 扩展（Manifest V3）开发。请根据用户需求「{扩展功能，例如：一键提取当前网页所有图片并打包下载}」生成一份可直接落地的扩展开发脚手架。请严格按以下结构输出：\n\n一、功能拆解：用三句话说明这个扩展解决什么用户痛点、核心交互是什么、用户通过什么入口触发它（浏览器图标、右键菜单或自动运行）。\n\n二、完整目录结构：给出项目目录树，至少包含 manifest.json、background service worker、content script、popup 页面与样式、可选的 options 页面；用一句话说明每个文件的职责。\n\n三、核心代码（必须采用 Manifest V3 写法，关键处加中文注释，代码可直接运行，不要写占位符）：\n1. manifest.json：包含 name、version、manifest_version 等于 3、permissions、action、background.service_worker、content_scripts 等字段，逐行注释每个权限的作用与触发安装警告的原因；\n2. background.js：后台逻辑骨架，例如监听浏览器图标点击、调用 chrome.downloads 或 chrome.tabs 等接口；\n3. content.js：注入页面的脚本，例如抓取当前文档里所有 img 标签的 src 并回传给后台；\n4. popup.html 与 popup.js：弹窗界面，展示提取结果并提供一键下载按钮；\n5. 如有需要，给出 options.html 的基础结构。\n\n四、权限与隐私说明：列出本次用到的 Chrome 接口权限，解释为什么要这些权限，并提示哪些权限会让用户在安装时看到警告；明确说明本扩展不收集任何用户隐私数据。\n\n五、本地调试步骤：列出在 chrome://extensions 打开开发者模式、加载已解压的扩展目录、查看后台日志与报错的具体操作。\n\n最后用一段中文总结这个扩展从用户点击到完成任务的完整工作流程，方便新手理解。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-147.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"浏览器扩展开发脚手架","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-147.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -97,7 +97,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

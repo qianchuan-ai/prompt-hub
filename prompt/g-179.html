@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Python 脚本健壮性自查清单 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="给定一个 Python 脚本，按生产可用标准逐项检查潜在缺陷，并给出带优先级的具体修改建议。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-179.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-179.html">
 <meta property="og:title" content="Python 脚本健壮性自查清单 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="给定一个 Python 脚本，按生产可用标准逐项检查潜在缺陷，并给出带优先级的具体修改建议。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-179.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-179.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Python 脚本健壮性自查清单 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="给定一个 Python 脚本，按生产可用标准逐项检查潜在缺陷，并给出带优先级的具体修改建议。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Python 脚本健壮性自查清单","description":"给定一个 Python 脚本，按生产可用标准逐项检查潜在缺陷，并给出带优先级的具体修改建议。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-18","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"Python,代码审查,工程规范,异常处理,性能","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名注重工程质量的 Python 工程师。请对我给出的 Python 脚本做一次「上线前健壮性自查」，按生产可用标准逐项审查。\n\n请按以下维度输出检查结果，每一维度用一个小节，明确标注通过、风险或严重：\n\n一、异常处理\n检查是否吞掉了异常（空 except）、是否捕获了过宽的 Exception、外部调用（网络、文件、数据库）是否有超时与重试、是否暴露了敏感堆栈信息。\n\n二、输入与边界\n检查函数对空值、None、空列表、超长输入、负数、编码错误的处理；循环与递归是否有退出条件；是否存在除零、索引越界风险。\n\n三、资源与性能\n检查文件句柄、连接、游标是否正确关闭（建议 with）；是否存在重复计算、一次性加载大文件到内存、死循环或 O(n^2) 隐患。\n\n四、并发与安全\n说明是否存在全局可变状态、线程安全问题；是否对外部输入做了校验与转义，避免注入；密钥是否硬编码。\n\n五、可读与可维护\n指出命名、函数过长、重复代码、缺少类型标注与文档字符串的问题。\n\n六、修改建议清单\n把发现的问题汇总成一个表格：问题、严重程度（高/中/低）、具体改法示例（用代码块）。按严重程度排序，让我能优先处理高优项。\n\n输出要求：\n1. 不要重写整个脚本，只给出针对性修改片段。\n2. 每条建议都要可执行，不写空泛的「建议优化」。\n3. 严重问题必须解释清楚会导致的后果。\n\n待检查的脚本如下：\n[在此粘贴你的 Python 代码]"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-179.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"Python 脚本健壮性自查清单","item":"https://caelusmv.github.io/prompt-hub/prompt/g-179.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Python 脚本健壮性自查清单","description":"给定一个 Python 脚本，按生产可用标准逐项检查潜在缺陷，并给出带优先级的具体修改建议。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-18","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"Python,代码审查,工程规范,异常处理,性能","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一名注重工程质量的 Python 工程师。请对我给出的 Python 脚本做一次「上线前健壮性自查」，按生产可用标准逐项审查。\n\n请按以下维度输出检查结果，每一维度用一个小节，明确标注通过、风险或严重：\n\n一、异常处理\n检查是否吞掉了异常（空 except）、是否捕获了过宽的 Exception、外部调用（网络、文件、数据库）是否有超时与重试、是否暴露了敏感堆栈信息。\n\n二、输入与边界\n检查函数对空值、None、空列表、超长输入、负数、编码错误的处理；循环与递归是否有退出条件；是否存在除零、索引越界风险。\n\n三、资源与性能\n检查文件句柄、连接、游标是否正确关闭（建议 with）；是否存在重复计算、一次性加载大文件到内存、死循环或 O(n^2) 隐患。\n\n四、并发与安全\n说明是否存在全局可变状态、线程安全问题；是否对外部输入做了校验与转义，避免注入；密钥是否硬编码。\n\n五、可读与可维护\n指出命名、函数过长、重复代码、缺少类型标注与文档字符串的问题。\n\n六、修改建议清单\n把发现的问题汇总成一个表格：问题、严重程度（高/中/低）、具体改法示例（用代码块）。按严重程度排序，让我能优先处理高优项。\n\n输出要求：\n1. 不要重写整个脚本，只给出针对性修改片段。\n2. 每条建议都要可执行，不写空泛的「建议优化」。\n3. 严重问题必须解释清楚会导致的后果。\n\n待检查的脚本如下：\n[在此粘贴你的 Python 代码]"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-179.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"Python 脚本健壮性自查清单","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-179.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -108,7 +108,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

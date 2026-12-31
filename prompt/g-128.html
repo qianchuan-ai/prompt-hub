@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Python 数据清洗脚本生成 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="描述脏数据问题，生成可直接运行的 pandas 清洗脚本">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-128.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-128.html">
 <meta property="og:title" content="Python 数据清洗脚本生成 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="描述脏数据问题，生成可直接运行的 pandas 清洗脚本">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-128.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-128.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Python 数据清洗脚本生成 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="描述脏数据问题，生成可直接运行的 pandas 清洗脚本">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Python 数据清洗脚本生成","description":"描述脏数据问题，生成可直接运行的 pandas 清洗脚本","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-13","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"pandas,数据清洗,数据处理","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位数据处理工程师。请针对下面的数据问题，生成一段可直接运行的 Python（pandas）清洗脚本：\n\n数据来源与格式：「{CSV / Excel / 数据库表，附字段说明}」\n需要处理的脏数据：「{缺失值 / 重复行 / 格式不一 / 异常值 / 编码乱码 / 单位不统一等}」\n期望结果：「{清洗后应该是什么样子}」\n\n要求：\n1. 用 pandas 读取数据并做必要的类型转换，路径用变量占位，方便替换；\n2. 针对每一种脏数据逐步处理：去重、填充或删除缺失、统一格式、剔除异常、纠正编码；\n3. 每一步都加中文注释，说明在做什么、为什么这么做；\n4. 脚本末尾输出清洗前后的行数、列数对比，以及被删除的异常行数；\n5. 给出 2 条后续校验建议（如校验唯一键、抽样核对）。\n\n代码要稳健，对空值和异常有兜底处理，不要硬编码假设；如果某类脏数据无法自动判断，请打印出来交由人工确认，而不是默默丢弃。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-128.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"Python 数据清洗脚本生成","item":"https://caelusmv.github.io/prompt-hub/prompt/g-128.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Python 数据清洗脚本生成","description":"描述脏数据问题，生成可直接运行的 pandas 清洗脚本","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-13","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"pandas,数据清洗,数据处理","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位数据处理工程师。请针对下面的数据问题，生成一段可直接运行的 Python（pandas）清洗脚本：\n\n数据来源与格式：「{CSV / Excel / 数据库表，附字段说明}」\n需要处理的脏数据：「{缺失值 / 重复行 / 格式不一 / 异常值 / 编码乱码 / 单位不统一等}」\n期望结果：「{清洗后应该是什么样子}」\n\n要求：\n1. 用 pandas 读取数据并做必要的类型转换，路径用变量占位，方便替换；\n2. 针对每一种脏数据逐步处理：去重、填充或删除缺失、统一格式、剔除异常、纠正编码；\n3. 每一步都加中文注释，说明在做什么、为什么这么做；\n4. 脚本末尾输出清洗前后的行数、列数对比，以及被删除的异常行数；\n5. 给出 2 条后续校验建议（如校验唯一键、抽样核对）。\n\n代码要稳健，对空值和异常有兜底处理，不要硬编码假设；如果某类脏数据无法自动判断，请打印出来交由人工确认，而不是默默丢弃。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-128.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"Python 数据清洗脚本生成","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-128.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -93,7 +93,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

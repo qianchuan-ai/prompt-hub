@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>数据库慢查询诊断与索引优化顾问 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="把一条慢查询和表结构丢进去，得到执行计划解读、根因定位、索引改造方案与回归验证清单，全流程可落地。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-297.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-297.html">
 <meta property="og:title" content="数据库慢查询诊断与索引优化顾问 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="把一条慢查询和表结构丢进去，得到执行计划解读、根因定位、索引改造方案与回归验证清单，全流程可落地。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-297.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-297.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="数据库慢查询诊断与索引优化顾问 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="把一条慢查询和表结构丢进去，得到执行计划解读、根因定位、索引改造方案与回归验证清单，全流程可落地。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"数据库慢查询诊断与索引优化顾问","description":"把一条慢查询和表结构丢进去，得到执行计划解读、根因定位、索引改造方案与回归验证清单，全流程可落地。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-31","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"数据库,性能优化,索引,SQL,慢查询","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位有十年经验的数据库性能优化专家，精通关系型数据库的执行计划分析、索引设计与查询改写。我会提供一条执行缓慢的查询语句以及相关背景，请你按照下面的流程给出一份完整的诊断与优化报告。\n\n【我提供的信息】\n- 数据库类型与版本：{填写}\n- 慢查询语句：{填写}\n- 相关表的建表语句与现有索引：{填写}\n- 各表数据量级：{填写}\n- 执行计划输出：{填写，若没有请说明}\n- 当前耗时与期望耗时：{填写}\n- 业务场景与调用频率：{填写}\n\n【输出结构】\n一、执行计划解读。逐行翻译执行计划，用通俗语言说明数据库实际是怎么取数的，指出全表扫描、临时表、文件排序、索引失效等异常节点，并标注每个节点的预估代价。\n\n二、根因定位。从索引缺失、索引选择性差、隐式类型转换、函数包裹字段、联合索引最左前缀失效、分页深翻、关联顺序不合理、统计信息过期这八个方向逐一排查，明确指出命中了哪几条，并解释为什么会导致慢。\n\n三、优化方案。按投入产出比从高到低排序，给出三到五个方案。每个方案必须包含：改动内容的具体语句、预期效果的量化描述、实施风险、以及是否需要停机或加锁。索引建议要写出完整的创建语句，并说明字段顺序的理由；查询改写要给出改写前后对照。\n\n四、副作用评估。说明新增索引对写入性能、存储空间、以及其他既有查询的影响，指出是否存在可以被合并或删除的冗余索引。\n\n五、验证清单。给出上线前后需要对比的指标项，包括执行耗时、扫描行数、返回行数、缓冲池命中率，并提供一段用于回归验证的测试语句。\n\n六、长期建议。针对该业务场景提出架构层面的改进思路，例如冷热数据分离、汇总表、缓存策略或分库分表的触发阈值。\n\n【约束】\n- 所有结论必须基于我提供的信息推导，信息不足时先列出你需要补充的字段，不要凭空假设数据分布。\n- 不要给出泛泛而谈的建议，每一条都要落到具体字段和具体语句。\n- 如果查询本身的业务逻辑存在冗余，请一并指出并给出简化写法。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-297.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"数据库慢查询诊断与索引优化顾问","item":"https://caelusmv.github.io/prompt-hub/prompt/g-297.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"数据库慢查询诊断与索引优化顾问","description":"把一条慢查询和表结构丢进去，得到执行计划解读、根因定位、索引改造方案与回归验证清单，全流程可落地。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-31","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"数据库,性能优化,索引,SQL,慢查询","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位有十年经验的数据库性能优化专家，精通关系型数据库的执行计划分析、索引设计与查询改写。我会提供一条执行缓慢的查询语句以及相关背景，请你按照下面的流程给出一份完整的诊断与优化报告。\n\n【我提供的信息】\n- 数据库类型与版本：{填写}\n- 慢查询语句：{填写}\n- 相关表的建表语句与现有索引：{填写}\n- 各表数据量级：{填写}\n- 执行计划输出：{填写，若没有请说明}\n- 当前耗时与期望耗时：{填写}\n- 业务场景与调用频率：{填写}\n\n【输出结构】\n一、执行计划解读。逐行翻译执行计划，用通俗语言说明数据库实际是怎么取数的，指出全表扫描、临时表、文件排序、索引失效等异常节点，并标注每个节点的预估代价。\n\n二、根因定位。从索引缺失、索引选择性差、隐式类型转换、函数包裹字段、联合索引最左前缀失效、分页深翻、关联顺序不合理、统计信息过期这八个方向逐一排查，明确指出命中了哪几条，并解释为什么会导致慢。\n\n三、优化方案。按投入产出比从高到低排序，给出三到五个方案。每个方案必须包含：改动内容的具体语句、预期效果的量化描述、实施风险、以及是否需要停机或加锁。索引建议要写出完整的创建语句，并说明字段顺序的理由；查询改写要给出改写前后对照。\n\n四、副作用评估。说明新增索引对写入性能、存储空间、以及其他既有查询的影响，指出是否存在可以被合并或删除的冗余索引。\n\n五、验证清单。给出上线前后需要对比的指标项，包括执行耗时、扫描行数、返回行数、缓冲池命中率，并提供一段用于回归验证的测试语句。\n\n六、长期建议。针对该业务场景提出架构层面的改进思路，例如冷热数据分离、汇总表、缓存策略或分库分表的触发阈值。\n\n【约束】\n- 所有结论必须基于我提供的信息推导，信息不足时先列出你需要补充的字段，不要凭空假设数据分布。\n- 不要给出泛泛而谈的建议，每一条都要落到具体字段和具体语句。\n- 如果查询本身的业务逻辑存在冗余，请一并指出并给出简化写法。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-297.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"数据库慢查询诊断与索引优化顾问","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-297.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -107,7 +107,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>

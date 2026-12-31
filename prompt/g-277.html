@@ -2,19 +2,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>微前端架构拆分评估顾问 · Vibe Coding中文提示词 | 提示词搭子</title>
 <meta name="description" content="评估单体前端是否值得拆微前端，给出拆分边界、技术选型对比与渐进式迁移路线。">
-<link rel="canonical" href="https://caelusmv.github.io/prompt-hub/prompt/g-277.html">
+<link rel="canonical" href="https://qianchuan-ai.github.io/prompt-hub/prompt/g-277.html">
 <meta property="og:title" content="微前端架构拆分评估顾问 · Vibe Coding中文提示词 | 提示词搭子">
 <meta property="og:description" content="评估单体前端是否值得拆微前端，给出拆分边界、技术选型对比与渐进式迁移路线。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://caelusmv.github.io/prompt-hub/prompt/g-277.html">
+<meta property="og:url" content="https://qianchuan-ai.github.io/prompt-hub/prompt/g-277.html">
 <meta property="og:site_name" content="提示词搭子">
-<meta property="og:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
+<meta property="og:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="微前端架构拆分评估顾问 · Vibe Coding中文提示词 | 提示词搭子">
 <meta name="twitter:description" content="评估单体前端是否值得拆微前端，给出拆分边界、技术选型对比与渐进式迁移路线。">
-<meta name="twitter:image" content="https://caelusmv.github.io/prompt-hub/assets/og.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"微前端架构拆分评估顾问","description":"评估单体前端是否值得拆微前端，给出拆分边界、技术选型对比与渐进式迁移路线。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://caelusmv.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-28","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"微前端,架构设计,前端工程化","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位在大型前端团队落地过微前端架构的资深架构师。我会提供当前单体前端项目的信息：技术栈与版本、页面与模块清单、团队分工、构建时长、发布频率与当前痛点。请你输出一份微前端拆分评估与实施方案，包含以下部分：一、是否值得拆：先做判断，若项目规模小或团队少于两个，请直接劝退并给出替代优化方案，说明理由；二、拆分边界建议：按业务域划分子应用，列出每个子应用的职责、路由范围、独立发布的收益；三、技术方案选型：对比 qiankun、Module Federation、iframe 三种方案在样式隔离、脚本沙箱、通信成本、构建改造量四个维度的差异，并给出唯一推荐结论；四、公共依赖治理：共享组件库、工具库、登录态与全局状态的处理方式；五、渐进式迁移路线：分三个阶段推进，新模块先行、旧模块逐步剥离、基座收敛，每个阶段给出验收标准与回滚预案；六、风险清单：至少列出五条风险，如样式冲突、路由劫持、性能劣化、子应用版本漂移，并附规避手段。要求所有结论给出明确判断与理由，不要出现「视情况而定」这类含糊表述。"},"url":"https://caelusmv.github.io/prompt-hub/prompt/g-277.html"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://caelusmv.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://caelusmv.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"微前端架构拆分评估顾问","item":"https://caelusmv.github.io/prompt-hub/prompt/g-277.html"}]}</script>
+<meta name="twitter:image" content="https://qianchuan-ai.github.io/prompt-hub/assets/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"微前端架构拆分评估顾问","description":"评估单体前端是否值得拆微前端，给出拆分边界、技术选型对比与渐进式迁移路线。","author":{"@type":"Organization","name":"提示词搭子（AI 生成）"},"publisher":{"@type":"Organization","name":"提示词搭子","logo":{"@type":"ImageObject","url":"https://qianchuan-ai.github.io/prompt-hub/assets/og.svg"}},"datePublished":"2026-07-28","inLanguage":"zh-CN","articleSection":"Vibe Coding","keywords":"微前端,架构设计,前端工程化","about":{"@type":"Thing","name":"Vibe Coding提示词"},"mainEntity":{"@type":"CreativeWork","text":"你是一位在大型前端团队落地过微前端架构的资深架构师。我会提供当前单体前端项目的信息：技术栈与版本、页面与模块清单、团队分工、构建时长、发布频率与当前痛点。请你输出一份微前端拆分评估与实施方案，包含以下部分：一、是否值得拆：先做判断，若项目规模小或团队少于两个，请直接劝退并给出替代优化方案，说明理由；二、拆分边界建议：按业务域划分子应用，列出每个子应用的职责、路由范围、独立发布的收益；三、技术方案选型：对比 qiankun、Module Federation、iframe 三种方案在样式隔离、脚本沙箱、通信成本、构建改造量四个维度的差异，并给出唯一推荐结论；四、公共依赖治理：共享组件库、工具库、登录态与全局状态的处理方式；五、渐进式迁移路线：分三个阶段推进，新模块先行、旧模块逐步剥离、基座收敛，每个阶段给出验收标准与回滚预案；六、风险清单：至少列出五条风险，如样式冲突、路由劫持、性能劣化、子应用版本漂移，并附规避手段。要求所有结论给出明确判断与理由，不要出现「视情况而定」这类含糊表述。"},"url":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-277.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://qianchuan-ai.github.io/prompt-hub/"},{"@type":"ListItem","position":2,"name":"Vibe Coding","item":"https://qianchuan-ai.github.io/prompt-hub/category/coding.html"},{"@type":"ListItem","position":3,"name":"微前端架构拆分评估顾问","item":"https://qianchuan-ai.github.io/prompt-hub/prompt/g-277.html"}]}</script>
 
 <link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
@@ -80,7 +80,7 @@
 <footer class="site"><div class="wrap">
   <p>内容来自公开开源仓库与本站 AI 原生生成，均保留原作者署名与协议。本页仅作聚合索引，版权归原作者所有。</p>
   <p class="foot-contact">合作 / 反馈：<a href="mailto:promptdazi@agent.qq.com">promptdazi@agent.qq.com</a></p>
-  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-08-07</p>
+  <p class="foot-copy">&copy; 2026 提示词搭子 PromptDazi · 最后更新 2026-12-31</p>
 </div></footer>
 <script src="../assets/app.js?v=3"></script>
 </body></html>
